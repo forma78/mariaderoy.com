@@ -20,7 +20,7 @@
 <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#f5f2ed;--bg2:#ece6dc;--card:#faf8f4;--text:#141210;--muted:#6e6358;--soft:#9a8f82;--line:#e0d7c9;
@@ -35,8 +35,8 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Jost,system-ui,sans-serif;font-weight:300;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;transition:background .4s,color .4s}
-.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;transition:background .4s,color .4s}
+.serif{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;letter-spacing:-.01em}
 em{font-style:italic}
 .acc{color:var(--accent)}
 .mute{color:var(--muted)}
@@ -44,9 +44,9 @@ em{font-style:italic}
 .meta{display:flex;justify-content:space-between;gap:12px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}
 .kicker{text-align:center;font-size:13px;letter-spacing:.42em;text-transform:uppercase;font-weight:500;margin:0 0 22px}
 .rule{height:1px;background:var(--line);border:0;margin:0 0 44px}
-h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;margin:0;letter-spacing:-.015em}
+h1,h2,h3{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;margin:0;letter-spacing:-.015em}
 h2{font-size:clamp(42px,7vw,72px);line-height:1;text-align:center}
-.sub{font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(22px,3.4vw,30px);color:var(--muted);text-align:center;margin:18px auto 0;max-width:720px;line-height:1.2}
+.sub{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-style:italic;font-size:clamp(22px,3.4vw,30px);color:var(--muted);text-align:center;margin:18px auto 0;max-width:720px;line-height:1.2}
 section{padding:96px 0;scroll-margin-top:64px}
 .btn{display:inline-block;padding:15px 34px;border-radius:999px;background:var(--btn);color:var(--btn-t);text-decoration:none;font-weight:400;font-size:15px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--btn);transition:.25s;cursor:pointer}
 .btn:hover{background:transparent;color:var(--btn)}
@@ -55,7 +55,7 @@ section{padding:96px 0;scroll-margin-top:64px}
 /* header */
 .top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-family:"Instrument Serif",serif;font-size:26px;text-decoration:none;color:var(--text)}
+.logo{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:26px;text-decoration:none;color:var(--text)}
 .logo em{color:var(--accent)}
 .top .btn{padding:9px 20px;font-size:12px}
 
@@ -65,7 +65,7 @@ section{padding:96px 0;scroll-margin-top:64px}
 .hero h1{font-size:clamp(54px,11vw,128px);line-height:.95}
 .hero h1 .l2{display:block;color:var(--muted)}
 .hero p.lead{max-width:560px;margin:30px auto 38px;color:var(--muted);font-size:18px}
-.hero-q{font-family:"Instrument Serif",serif;font-size:clamp(28px,5.4vw,44px);line-height:1.1;max-width:640px;margin:0 auto 36px;padding-top:28px;border-top:1px solid var(--line)}
+.hero-q{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:clamp(28px,5.4vw,44px);line-height:1.1;max-width:640px;margin:0 auto 36px;padding-top:28px;border-top:1px solid var(--line)}
 .hero-q .sub-q{display:block;font-style:italic;font-size:.6em;color:var(--muted);margin-top:10px}
 .hero{text-align:left}
 .hero .kicker{text-align:left;color:var(--accent)}
@@ -82,7 +82,7 @@ section{padding:96px 0;scroll-margin-top:64px}
 .portrait figcaption{display:flex;justify-content:space-between;margin-top:12px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px;border-top:1px solid var(--line)}
 .stat{padding:22px 0 0}
-.stat b{display:block;font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(46px,7vw,64px);line-height:1;color:var(--accent)}
+.stat b{display:block;font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;font-size:clamp(46px,7vw,64px);line-height:1;color:var(--accent)}
 .stat span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 
 /* map */
@@ -106,7 +106,7 @@ section{padding:96px 0;scroll-margin-top:64px}
 /* use cases */
 .cases-list{max-width:820px;margin:0 auto;border-top:1px solid var(--line)}
 .uc{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:30px 0;border-bottom:1px solid var(--line)}
-.uc i{display:block;font-family:"Instrument Serif",serif;font-style:italic;font-size:46px;line-height:1;color:var(--accent);padding-top:2px;will-change:transform,opacity}
+.uc i{display:block;font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-style:italic;font-size:46px;line-height:1;color:var(--accent);padding-top:2px;will-change:transform,opacity}
 .uc > div{will-change:transform}
 .uc h3{font-size:clamp(30px,4.4vw,42px);line-height:1.05}
 .uc p{margin:8px 0 0;color:var(--muted)}
@@ -122,7 +122,7 @@ section{padding:96px 0;scroll-margin-top:64px}
 
 /* meaning cloud */
 .cloud{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:6px 22px;max-width:900px;margin:48px auto 0;text-align:center}
-.cloud button{font-family:"Instrument Serif",serif;background:none;border:0;color:var(--text);cursor:pointer;padding:2px 4px;line-height:1.05;transition:color .25s,transform .25s;opacity:0;transform:translateY(12px)}
+.cloud button{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;background:none;border:0;color:var(--text);cursor:pointer;padding:2px 4px;line-height:1.05;transition:color .25s,transform .25s;opacity:0;transform:translateY(12px)}
 .cloud.in button{opacity:1;transform:none;transition:opacity .7s,transform .7s,color .25s}
 .cloud button.i{font-style:italic}
 .cloud button.a{color:var(--accent)}
@@ -131,7 +131,7 @@ section{padding:96px 0;scroll-margin-top:64px}
 .cloud button.act{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:8px}
 .meaning{max-width:560px;margin:36px auto 0;text-align:center;min-height:84px}
 .meaning b{display:block;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);font-weight:500;margin-bottom:8px}
-.meaning p{margin:0;font-family:"Instrument Serif",serif;font-style:italic;font-size:24px;line-height:1.25;color:var(--muted)}
+.meaning p{margin:0;font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-style:italic;font-size:24px;line-height:1.25;color:var(--muted)}
 
 /* real cases */
 .dark{background:#1a1714;color:#f3eee6}
@@ -162,7 +162,7 @@ section{padding:96px 0;scroll-margin-top:64px}
 /* steps */
 .steps{display:grid;gap:40px;margin-top:20px}
 .step{text-align:center}
-.step b{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:64px;color:var(--accent);line-height:1}
+.step b{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-style:italic;font-weight:400;font-size:64px;color:var(--accent);line-height:1}
 .step h3{font-size:32px;margin:8px 0}
 .step p{margin:0 auto;color:var(--muted);max-width:300px}
 
@@ -170,25 +170,25 @@ section{padding:96px 0;scroll-margin-top:64px}
 .offer{background:var(--bg2);text-align:center}
 .box{max-width:580px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:32px;padding:52px 30px;box-shadow:var(--shadow)}
 .box .meta{margin-bottom:34px}
-.price{font-family:"Instrument Serif",serif;font-size:clamp(96px,18vw,140px);line-height:.9;margin:10px 0 4px}
+.price{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:clamp(96px,18vw,140px);line-height:.9;margin:10px 0 4px}
 .box ul{list-style:none;padding:0;margin:30px auto 36px;text-align:left;max-width:380px}
 .box li{padding:13px 0;border-bottom:1px solid var(--line);color:var(--muted)}
 .deliv{margin:30px 0 0;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--accent);font-weight:500}
 .deliv+ul{margin-top:10px!important}
-.plus{font-family:"Instrument Serif",serif;font-size:24px;margin:-12px 0 32px}
+.plus{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:24px;margin:-12px 0 32px}
 .box li::before{content:"—";color:var(--accent);margin-right:12px}
 .paynote{margin:16px 0 0;font-size:12px;letter-spacing:.08em;color:var(--soft)}
 .thanks-box h2{font-size:clamp(40px,7vw,60px);margin:0 0 6px}
-.thanks-box .steps-t{list-style:none;padding:0;margin:30px auto 34px;text-align:left;max-width:420px;counter-reset:t}
-.thanks-box .steps-t li{counter-increment:t;color:var(--text)}
-.thanks-box .steps-t li::before{content:counter(t,upper-roman);font-family:"Instrument Serif",serif;color:var(--accent);margin-right:14px}
+.thanks-box .steps-t{list-style:none;padding:0;margin:30px 0 34px;text-align:left;max-width:420px;counter-reset:t}
+.thanks-box .steps-t li{counter-increment:t;color:var(--text);padding:8px 0}
+.thanks-box .steps-t li::before{content:counter(t,upper-roman);font-family:"Space Mono",monospace;font-size:13px;letter-spacing:.1em;color:var(--red);margin-right:14px}
 .contact-line{margin-top:18px;font-size:14px;color:var(--soft)}
 
 /* faq */
 details{border-bottom:1px solid var(--line);padding:22px 0}
-summary{cursor:pointer;font-family:"Instrument Serif",serif;font-size:28px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary{cursor:pointer;font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:28px;list-style:none;display:flex;justify-content:space-between;gap:16px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--accent);font-family:Jost,sans-serif;font-weight:300}
+summary::after{content:"+";color:var(--accent);font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300}
 details[open] summary::after{content:"–"}
 details p{color:var(--muted);margin:12px 0 0}
 
@@ -203,7 +203,7 @@ footer .btn:hover{background:transparent;color:#f3eee6}
 .social a{width:54px;height:54px;border-radius:16px;background:#2b2723;display:grid;place-items:center;color:#f3eee6;transition:.25s}
 .social a:hover{background:#e8b563;color:#141210}
 .social svg{width:22px;height:22px}
-.bigname{font-family:"Instrument Serif",serif;font-size:clamp(64px,14vw,140px);line-height:1;margin:20px 0 24px}
+.bigname{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:clamp(64px,14vw,140px);line-height:1;margin:20px 0 24px}
 .bigname em{color:#e8b563}
 footer small{color:#8a8075;letter-spacing:.14em;font-size:12px;text-transform:uppercase}
 
@@ -223,7 +223,7 @@ footer small{color:#8a8075;letter-spacing:.14em;font-size:12px;text-transform:up
 .tile .tm,.tile .tb{position:relative;z-index:1}
 .tile.has-img .tm,.tile.has-img .tb{color:#f6f1e9}
 .tm{font-size:10px;letter-spacing:.26em;text-transform:uppercase;opacity:.75}
-.tn{display:block;font-family:"Instrument Serif",serif;font-size:clamp(26px,7vw,40px);line-height:1}
+.tn{display:block;font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:clamp(26px,7vw,40px);line-height:1}
 .tn em{color:var(--wa)}
 .tile.has-img .tn em{color:#e8b563}
 .tt{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
@@ -240,7 +240,7 @@ footer small{color:#8a8075;letter-spacing:.14em;font-size:12px;text-transform:up
 .pm-gal::-webkit-scrollbar{display:none}
 .pm-gal img{flex:0 0 100%;width:100%;aspect-ratio:4/4.4;object-fit:cover;scroll-snap-align:start;background:#fff}
 .pm-gal img.logo{object-fit:contain;padding:12%}
-.pm-cover{flex:0 0 100%;aspect-ratio:16/10;display:grid;place-items:center;background:var(--wb);color:var(--wf);font-family:"Instrument Serif",serif;font-size:clamp(48px,13vw,76px);line-height:1;text-align:center;padding:24px}
+.pm-cover{flex:0 0 100%;aspect-ratio:16/10;display:grid;place-items:center;background:var(--wb);color:var(--wf);font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:clamp(48px,13vw,76px);line-height:1;text-align:center;padding:24px}
 .pm-cover em{color:var(--wa)}
 .pm-body{padding:26px 24px 30px}
 .pm-body h3{font-size:clamp(40px,10vw,60px);line-height:1;margin:18px 0 14px}
@@ -248,7 +248,7 @@ footer small{color:#8a8075;letter-spacing:.14em;font-size:12px;text-transform:up
 .pm-tags{display:flex;flex-wrap:wrap;gap:8px}
 .pm-tags span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--muted)}
 .pm-body p{color:var(--muted);margin:18px 0 26px;font-size:17px}
-.pm-body p.soon{font-family:"Instrument Serif",serif;font-style:italic;font-size:22px}
+.pm-body p.soon{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-style:italic;font-size:22px}
 .pm-nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .pm-nav button{font:inherit;font-size:12px;letter-spacing:.2em;text-transform:uppercase;background:none;border:0;color:var(--muted);cursor:pointer;padding:10px 0}
 .pm-nav .btn{padding:12px 20px;font-size:12px}
@@ -268,8 +268,8 @@ footer small{color:#8a8075;letter-spacing:.14em;font-size:12px;text-transform:up
 .contact-grid{display:grid;gap:40px;align-items:start}
 .contact-left h2{text-align:left;font-size:clamp(40px,7vw,60px)}
 .contact-left p{color:var(--muted);margin:18px 0 0}
-.cmail{display:inline-block;margin-top:14px;font-family:"Instrument Serif",serif;font-size:26px;color:var(--text);text-decoration:none;border-bottom:1px solid var(--accent)}
-.contact-left .or{font-family:"Instrument Serif",serif;font-style:italic;font-size:26px;color:var(--accent);margin-top:28px}
+.cmail{display:inline-block;margin-top:14px;font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:26px;color:var(--text);text-decoration:none;border-bottom:1px solid var(--accent)}
+.contact-left .or{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-style:italic;font-size:26px;color:var(--accent);margin-top:28px}
 .contact-form{display:grid;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:26px 22px}
 .contact-form .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .contact-form label span{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
@@ -292,7 +292,7 @@ footer small{color:#8a8075;letter-spacing:.14em;font-size:12px;text-transform:up
 .svc ul{list-style:none;padding:0;margin:22px 0 0}
 .svc li{padding:11px 0;border-top:1px solid var(--line);color:var(--text);font-size:15px}
 .svc li::before{content:"—";color:var(--accent);margin-right:12px}
-.pnote{text-align:center;color:var(--muted);margin:32px 0 0;font-family:"Instrument Serif",serif;font-style:italic;font-size:22px}
+.pnote{text-align:center;color:var(--muted);margin:32px 0 0;font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-style:italic;font-size:22px}
 .topic{display:flex;flex-wrap:wrap;gap:8px}
 .topic .tlabel{width:100%;margin:0 0 2px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
 .topic label{position:relative;cursor:pointer}
@@ -319,15 +319,15 @@ footer small{color:#8a8075;letter-spacing:.14em;font-size:12px;text-transform:up
 .tile.no-name .tt{margin-top:0}
 
 .testi{position:relative;margin:56px 0 0;padding:72px 28px 32px;background:#1a1714;color:#f3eee6;border-radius:28px;overflow:hidden}
-.testi .qmark{position:absolute;top:-18px;left:18px;font-family:"Instrument Serif",serif;font-size:160px;line-height:1;color:#e8b563;opacity:.9}
+.testi .qmark{position:absolute;top:-18px;left:18px;font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:160px;line-height:1;color:#e8b563;opacity:.9}
 .testi blockquote{margin:0;position:relative}
-.testi p{font-family:"Instrument Serif",serif;font-size:clamp(20px,3vw,26px);line-height:1.3;color:#d9d1c5;margin:0 0 16px}
+.testi p{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:clamp(20px,3vw,26px);line-height:1.3;color:#d9d1c5;margin:0 0 16px}
 .testi p.lead-q{font-style:italic;font-size:clamp(28px,5vw,40px);line-height:1.1;color:#f3eee6}
 .testi p.lead-q:last-child{color:#e8b563;margin-bottom:0}
 .testi figcaption{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:28px;padding-top:18px;border-top:1px solid #332e29;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#b3a99c}
 .testi figcaption a{color:#e8b563;text-decoration:none}
 @media(min-width:760px){.testi{padding:64px 64px 40px}}
-.testi .tname{display:block;font-family:"Instrument Serif",serif;font-weight:400;font-size:24px;letter-spacing:0;text-transform:none;color:#f3eee6;margin-bottom:4px}
+.testi .tname{display:block;font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;font-size:24px;letter-spacing:0;text-transform:none;color:#f3eee6;margin-bottom:4px}
 
 /* cover collage */
 .cover{position:relative;height:min(122vw,640px);padding:0;overflow:hidden}
@@ -348,9 +348,9 @@ footer small{color:#8a8075;letter-spacing:.14em;font-size:12px;text-transform:up
 @media (prefers-reduced-motion:reduce){.cc{animation:none}}
 .hello{padding:8px 0 40px}
 .letter{max-width:720px}
-.hello-p{font-family:"Instrument Serif",serif;font-size:clamp(24px,4.4vw,38px);line-height:1.2;margin:14px 0 0}
+.hello-p{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:clamp(24px,4.4vw,38px);line-height:1.2;margin:14px 0 0}
 .hello-p+.hello-p{color:var(--muted);font-style:italic}
-.sign{font-family:"Instrument Serif",serif;font-style:italic;font-size:26px;color:var(--accent);margin:22px 0 0}
+.sign{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-style:italic;font-size:26px;color:var(--accent);margin:22px 0 0}
 .hello .cta-row{justify-content:flex-start}
 .hello-h{font-size:clamp(52px,10vw,96px);line-height:1;margin:0;text-align:left}
 .hello .cta-row{margin-top:32px}
@@ -372,8 +372,8 @@ body.menu-open{overflow:hidden}
 .menu-links li{counter-increment:m;border-bottom:1px solid var(--line);opacity:0;transform:translateY(14px);transition:opacity .45s,transform .45s}
 body.menu-open .menu-links li{opacity:1;transform:none}
 .menu-links li:nth-child(2){transition-delay:.04s}.menu-links li:nth-child(3){transition-delay:.08s}.menu-links li:nth-child(4){transition-delay:.12s}.menu-links li:nth-child(5){transition-delay:.16s}.menu-links li:nth-child(6){transition-delay:.2s}.menu-links li:nth-child(7){transition-delay:.24s}.menu-links li:nth-child(8){transition-delay:.28s}
-.menu-links a{display:flex;align-items:baseline;gap:16px;padding:12px 0;font-family:"Instrument Serif",serif;font-size:clamp(34px,8vw,56px);line-height:1.05;color:var(--text);text-decoration:none;transition:color .2s}
-.menu-links a::before{content:counter(m,decimal-leading-zero);font-family:Jost,sans-serif;font-size:11px;letter-spacing:.2em;color:var(--accent);min-width:22px}
+.menu-links a{display:flex;align-items:baseline;gap:16px;padding:12px 0;font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:clamp(34px,8vw,56px);line-height:1.05;color:var(--text);text-decoration:none;transition:color .2s}
+.menu-links a::before{content:counter(m,decimal-leading-zero);font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:.2em;color:var(--accent);min-width:22px}
 .menu-links a:hover{color:var(--accent)}
 .menu-cta{align-self:flex-start;margin-top:32px}
 .menu-foot{display:flex;gap:22px;margin-top:auto;padding-top:40px}
@@ -386,6 +386,23 @@ body.menu-open .menu-links li{opacity:1;transform:none}
 .totop svg{width:20px;height:20px}
 body.menu-open .totop,body.menu-open .tg{opacity:0;pointer-events:none}
 .countries-txt{text-align:center;max-width:640px;margin:28px auto 0;font-size:12px;letter-spacing:.24em;line-height:2;text-transform:uppercase;color:var(--muted)}
+
+
+/* inside an audit: screen recording */
+.rec{margin-top:36px;background:#141414;border-radius:14px;padding:0 10px 10px;box-shadow:0 30px 60px rgba(0,0,0,.18);cursor:pointer;max-width:960px}
+.rec-bar{display:flex;align-items:center;gap:7px;height:34px;padding:0 4px}
+.rec-dot{width:9px;height:9px;border-radius:50%;background:#3a3a3a}
+.rec-file{margin-left:10px;font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.1em;color:#9a9a9a}
+.rec-live{margin-left:auto;font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.1em;color:#e0443e;animation:blink 1.6s steps(1) infinite}
+@keyframes blink{50%{opacity:.25}}
+.rec-screen{position:relative;overflow:hidden;aspect-ratio:2000/1080;background:#2a2a2a;border-radius:4px}
+.rec-stack{position:absolute;left:0;top:0;width:100%;animation:recscroll 26s cubic-bezier(.65,0,.35,1) infinite}
+.rec.paused .rec-stack,.rec.paused .rec-live{animation-play-state:paused}
+.rec-item{aspect-ratio:2000/1080;display:flex;align-items:flex-start}
+.rec-item img{display:block;width:100%;aspect-ratio:2000/1040;object-fit:cover;background:#fff}
+.rec-list{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px;font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ins-note{margin:14px 0 0;font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+@keyframes recscroll{0.00%{transform:translateY(0.0000%)}9.00%{transform:translateY(0.0000%)}12.50%{transform:translateY(-11.1111%)}21.50%{transform:translateY(-11.1111%)}25.00%{transform:translateY(-22.2222%)}34.00%{transform:translateY(-22.2222%)}37.50%{transform:translateY(-33.3333%)}46.50%{transform:translateY(-33.3333%)}50.00%{transform:translateY(-44.4444%)}59.00%{transform:translateY(-44.4444%)}62.50%{transform:translateY(-55.5556%)}71.50%{transform:translateY(-55.5556%)}75.00%{transform:translateY(-66.6667%)}84.00%{transform:translateY(-66.6667%)}87.50%{transform:translateY(-77.7778%)}96.50%{transform:translateY(-77.7778%)}100%{transform:translateY(-88.8889%)}}
 /* toggle */
 .tg{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;width:50px;height:50px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;box-shadow:var(--shadow);display:grid;place-items:center}
 .tg svg{width:20px;height:20px}
@@ -401,6 +418,181 @@ body.menu-open .totop,body.menu-open .tg{opacity:0;pointer-events:none}
   .steps{grid-template-columns:repeat(3,1fr)}
   .uc{grid-template-columns:90px 1fr}
 }
+
+/* ================= SWISS OVERRIDE ================= */
+:root{--bg:#ffffff;--bg2:#ebeae6;--card:#f4f3f0;--text:#111;--muted:#6b6b6b;--soft:#9a9a9a;--line:#e2e1dd;--accent:#111;--accent2:#111;--btn:#111;--btn-t:#fff;--shadow:none}
+:root[data-theme="dark"]{--bg:#0f0f0f;--bg2:#1a1a1a;--card:#1a1a1a;--text:#f2f2f2;--muted:#9a9a9a;--soft:#777;--line:#2a2a2a;--accent:#f2f2f2;--btn:#f2f2f2;--btn-t:#0f0f0f}
+body{font-weight:400;font-size:17px;letter-spacing:-.01em}
+h1,h2,h3,.name,.price,.stat b,.tn,.bigname,.cmail,summary,.menu-links a,.hello-p,.pm-cover,.svc h3,.path h3,.uc h3,.case h3{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif!important;font-weight:500!important;letter-spacing:-.045em!important;font-style:normal!important}
+em,i,.sign,.sub,.pnote,.or,.url,.hello-p+.hello-p,.meaning p,.testi p.lead-q{font-style:normal!important}
+h1 em,h2 em,h3 em,.tn em,.logo em,.bigname em,.acc{color:inherit!important}
+.sub,.meaning p,.pnote,.or,.hello-p+.hello-p{font-family:Inter,sans-serif!important;color:var(--muted)!important;letter-spacing:-.02em}
+h2,.hero,.hello,.page-hero,.sub,.kicker,.countries-txt,.steps .step,.offer,.subscribe,.cta-row,.goals,.lib-link,.cloud,.meaning,.sectors,.countries-txt{text-align:left!important;justify-content:flex-start!important}
+.sub,.countries-txt,.meaning,.box,.hero-q{margin-left:0!important;margin-right:0!important}
+.kicker{font-family:"Space Mono",monospace!important;font-size:12px!important;letter-spacing:.2em!important;font-weight:400!important;color:var(--muted)!important}
+.rule{margin-bottom:28px!important}
+h2{font-size:clamp(40px,9vw,88px)!important;line-height:.98!important}
+.hero h1.ba-title{font-size:clamp(56px,14vw,128px)!important;line-height:.92!important}
+/* wordmark */
+.logo,.bigname{font-family:"Space Mono",monospace!important;font-weight:700!important;text-transform:uppercase;letter-spacing:.32em!important;font-size:15px!important}
+.logo em,.bigname em{font-style:normal!important}
+.bigname{font-size:clamp(20px,4vw,30px)!important;margin:36px 0 18px!important}
+.top{background:var(--bg)!important;backdrop-filter:none!important;border-bottom:0!important}
+.menu-btn{border:0!important;background:none!important;padding:0!important;font-family:Inter,sans-serif!important;font-size:17px!important;letter-spacing:-.01em!important;text-transform:none!important}
+.mb-lines{display:none}
+body.menu-open .menu-btn{color:var(--text)!important;background:none!important}
+/* buttons + links */
+.btn{font-family:Inter,sans-serif;text-transform:none!important;letter-spacing:-.01em!important;font-size:17px!important;font-weight:400!important;padding:17px 30px!important}
+.btn.ghost,.btn.lightbtn.ghostd{background:none!important;border:0!important;padding:6px 0!important;border-radius:0!important;border-bottom:1px solid currentColor!important;color:var(--text)!important}
+.more,.lib-link a,.pm-nav button,.menu-foot a,.case .cm,.tag,.svc .tag,.path .tag,.stat span,.meta,.tm,.tt span,.pm-tags span,.deliv,.price-note,.contact-form label span,.topic .tlabel,.menu-links a::before,.uc i{font-family:"Space Mono",monospace!important;letter-spacing:.08em!important;text-transform:uppercase}
+.uc i{font-size:13px!important;font-style:normal!important;color:var(--muted)!important;padding-top:10px!important}
+.lib-link a,.more{border-bottom:1px solid currentColor!important;color:inherit!important}
+/* cover */
+.cover{background:var(--bg2)}
+.cover-bg{display:none}
+.cc{transform:none!important;box-shadow:none!important;border-radius:0!important;padding:0!important;background:none!important;animation-name:fadeup!important}
+.cc img{border-radius:0!important}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}}
+.collage{display:grid!important;grid-template-columns:repeat(5,1fr);gap:10px;align-items:end;padding:0 24px;top:auto!important;bottom:9%;height:auto!important;width:min(100%,1080px)!important}
+.collage .cc{position:static!important;width:auto!important;margin:0!important}
+.collage .cm{grid-column:3;order:3}
+.collage .c1{order:1}.collage .c3{order:2}.collage .c2{order:4}.collage .c4{order:5}
+.collage .cm img{aspect-ratio:3/4}
+.cover{height:min(80vw,520px)!important}
+/* hello */
+.hello{padding-top:48px!important}
+.hello-h{font-size:clamp(56px,13vw,120px)!important;letter-spacing:-.055em!important}
+.hello-p{font-size:clamp(24px,5vw,40px)!important;line-height:1.1!important}
+.sign{font-family:"Space Mono",monospace!important;font-size:13px!important;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)!important}
+/* cards, tiles, rounding */
+.path,.svc,.box,.contact-form,.testi,.tile,.case figure,.portrait img,.pm-card,.sub-form,.sectors span,.topic label span,.cyl-nav button,.gdots button{border-radius:2px!important}
+.btn,.sub-form{border-radius:999px!important}
+.sectors span{background:none!important;font-size:15px!important}
+.dark,footer{background:#111!important}
+.testi{background:#111!important}
+.testi .qmark{display:none}
+.case h3,.dark h2{color:#fff}
+.tile{transition:none}.tile img{filter:grayscale(.15)}
+.cloud button{font-weight:500!important;color:var(--soft)!important}
+.cloud button.act,.cloud button:hover{color:var(--text)!important;text-decoration:none!important}
+.price{font-weight:500!important;letter-spacing:-.06em!important}
+.box{box-shadow:none!important;text-align:left!important}.box ul{margin-left:0!important}
+.offer h2{text-align:left!important}
+.plus{font-family:Inter,sans-serif!important;font-size:20px!important;letter-spacing:-.02em}
+.plus em{font-style:normal}
+summary::after{font-family:Inter,sans-serif!important;color:var(--text)!important}
+.fnav a{font-family:Inter,sans-serif;font-weight:400}
+footer{text-align:left!important;padding-left:24px!important}
+footer .social{justify-content:flex-start!important}
+.fnav{margin-left:0!important}
+.tg,.totop{border-radius:50%!important}
+.cta-row{align-items:center!important;gap:28px!important}
+.btn.ghost{line-height:1.3!important;margin-left:4px}
+.cloud button,.step b{font-style:normal!important}
+.step b{font-family:"Space Mono",monospace!important;font-size:14px!important;letter-spacing:.1em;color:var(--muted)!important}
+.cover{height:auto!important;padding:48px 0 28px!important}
+.collage{position:relative!important;left:auto!important;bottom:auto!important;transform:none!important;margin:0 auto;grid-template-columns:1fr 1.4fr 1fr!important;gap:8px!important;padding:0 24px!important}
+.collage .c3,.collage .c4{display:none}
+.collage .c1{order:1}.collage .cm{order:2;grid-column:auto!important}.collage .c2{order:3}
+@media(min-width:760px){.collage{grid-template-columns:1fr 1fr 1.4fr 1fr 1fr!important;gap:12px!important}.collage .c3,.collage .c4{display:block}.collage .c1{order:1}.collage .c3{order:2}.collage .cm{order:3}.collage .c2{order:4}.collage .c4{order:5}}
+
+
+/* calm wordmark */
+.logo,.bigname{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif!important;font-weight:500!important;text-transform:none!important;letter-spacing:-.035em!important}
+.logo{font-size:22px!important}
+.bigname{font-size:clamp(48px,11vw,110px)!important;letter-spacing:-.055em!important;line-height:1!important;margin:40px 0 20px!important}
+
+/* gold accent */
+:root{--red:#A86F23}
+:root[data-theme="dark"]{--red:#E2B466}
+.cloud button.a{color:var(--red)!important}
+.cloud button.act,.cloud button:hover{color:var(--red)!important;text-decoration:underline!important;text-decoration-thickness:1px!important;text-underline-offset:8px!important}
+.meaning b{color:var(--red)!important}
+.hero .kicker{color:var(--red)!important}
+.uc i,.step b{color:var(--red)!important}
+.box li::before{color:var(--red)!important}
+.rec-list li:first-child{color:var(--red)}
+.price-old{font-size:32px;color:var(--muted);text-decoration:line-through;text-decoration-thickness:2px;margin-top:18px;letter-spacing:-.02em}
+
+/* neutral footer */
+footer,footer .fnav a,footer .bigname,footer .bigname em,footer .social a{color:#F2F2F2!important}
+footer small{color:#8C8C8C!important}
+footer .social a{background:#262626!important}
+footer .social a:hover{background:#F2F2F2!important;color:#111!important}
+footer .fnav a:hover{color:#BDBDBD!important}
+footer .btn{background:#F2F2F2!important;color:#111!important;border-color:#F2F2F2!important}
+footer .btn:hover{background:transparent!important;color:#F2F2F2!important}
+.rec.r169 .rec-screen,.rec.r169 .rec-item{aspect-ratio:16/9.45}
+.rec.r169 .rec-item img{aspect-ratio:16/9}
+.rec.r169 .rec-stack{animation-duration:28s}
+.testi .qmark{display:block!important;font-family:Inter,sans-serif!important;color:var(--red)!important;font-size:120px!important;top:-6px!important;left:22px!important}
+.rec-line{font-size:clamp(24px,4.6vw,36px);line-height:1.2;letter-spacing:-.03em;font-weight:500;max-width:900px;margin:0}
+.rec-line a{color:var(--text);text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:6px}
+.rec-line a:hover{color:var(--red)}
+.deliv-grid{display:grid;gap:56px;margin-top:40px}
+.deliv-col .rec{margin-top:14px}
+.deliv-lab{margin:0;font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--text)}
+.deliv-lab span{color:var(--red);margin-right:8px}
+@media(min-width:900px){.deliv-grid{grid-template-columns:1fr 1fr;gap:32px}}
+/* tighter gaps between white sections */
+.works{padding-bottom:40px!important}
+.inside{padding-bottom:40px!important}
+#works-wwm{padding-top:40px!important}
+#for-you{padding-top:56px!important}
+#guide{padding-top:56px!important}
+.recommend{padding-bottom:72px!important}
+
+/* expertise, method, ways, articles */
+.exp-grid{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
+.exp{background:var(--bg);padding:30px 26px}
+.exp-n{font-family:"Space Mono",monospace;font-size:13px;letter-spacing:.1em;color:var(--red)}
+.exp h3{font-size:28px!important;line-height:1.1!important;margin:14px 0 10px}
+.exp p{margin:0;color:var(--muted);font-size:16px}
+.exp ul{list-style:none;padding:0;margin:18px 0 0}
+.exp li{font-size:15px;padding:9px 0;border-top:1px solid var(--line)}
+.steps-4{display:grid;gap:28px;margin-top:40px}
+.st h3{font-size:30px!important;margin:10px 0 8px}
+.st p{margin:0;color:var(--muted);font-size:16px}
+.mech{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#E2B466;margin:12px 0 0}
+.ways{display:grid;gap:14px;margin-top:40px}
+.way{display:block;background:var(--bg);border:1px solid var(--line);padding:28px 24px;text-decoration:none;color:var(--text);transition:border-color .2s}
+.way:hover{border-color:var(--text)}
+.way h3{font-size:28px!important;margin:12px 0 8px}
+.way p{margin:0;color:var(--muted);font-size:16px}
+.way-go{display:inline-block;margin-top:18px;font-size:15px;border-bottom:1px solid var(--red);padding-bottom:3px}
+#kind-words .testi{margin-top:0}
+@media(min-width:760px){.exp-grid{grid-template-columns:1fr 1fr}.steps-4{grid-template-columns:repeat(4,1fr)}.ways{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1100px){.exp-grid{grid-template-columns:repeat(4,1fr)}}
+.art-wrap{max-width:760px}
+.art-hero{padding:40px 0 24px}
+.art-back{font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.article h1{font-size:clamp(40px,8vw,72px)!important;line-height:1!important;margin:22px 0 0}
+.art-sub{font-size:clamp(20px,3.4vw,26px);line-height:1.3;color:var(--muted);margin:20px 0 0;letter-spacing:-.02em}
+.art-by{font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin:22px 0 0}
+.art-cover{margin:32px 0 0}.art-cover img{display:block;width:100%;max-height:640px;object-fit:cover}
+.art-body{padding-top:16px}
+.art-body h2{font-size:clamp(26px,4.4vw,34px)!important;line-height:1.1!important;margin:48px 0 14px!important}
+.art-body p{font-size:19px;line-height:1.6;margin:0 0 16px;color:var(--text)}
+.art-fig{margin:28px 0}.art-fig img{display:block;width:100%;max-height:560px;object-fit:cover}
+.art-q{margin:56px 0;padding:28px 0;border-top:2px solid var(--text);border-bottom:1px solid var(--line);font-size:clamp(28px,5vw,42px);line-height:1.1;letter-spacing:-.04em;font-weight:500}
+.art-about{display:flex;gap:18px;align-items:center;background:var(--card);padding:20px;margin-top:24px}
+.art-about img{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.art-about p{margin:0!important;font-size:16px!important;color:var(--muted)!important}
+.art-src{margin-top:40px;border-top:1px solid var(--line)}
+.art-src summary{font-size:18px!important}
+.art-src li{font-size:15px;line-height:1.5;color:var(--muted);margin:8px 0}
+.art-src a{color:var(--text)}
+.art-nav{display:flex;justify-content:space-between;margin:40px 0 0;padding-top:20px;border-top:1px solid var(--line);font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.art-nav a{color:var(--text);text-decoration:none}
+.exp li a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.c-social{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--line)}
+.c-social li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.c-social span{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.c-social a{color:var(--text);text-decoration:none;font-size:17px}
+.c-social a:hover{color:var(--accent)}
+section{padding:72px 0}
+@media(max-width:759px){section{padding:48px 0}.hello{padding:8px 0 32px}}
+.pnote{text-align:left!important}
 </style>
 </head>
 <body>
@@ -416,13 +608,14 @@ body.menu-open .totop,body.menu-open .tg{opacity:0;pointer-events:none}
   <nav class="menu-in" aria-label="Main">
     <ol class="menu-links">
       <li><a href="#about">About</a></li>
-      <li><a href="#brand-audit">Brand audit</a></li>
+      <li><a href="#expertise">Expertise</a></li>
       <li><a href="#work-with-me">Work with me</a></li>
-      <li><a href="#library">Library</a></li>
+      <li><a href="#audit">Brand audit</a></li>
+      <li><a href="#thoughts">Thoughts</a></li>
       <li><a href="#teaching">Teaching</a></li>
       <li><a href="#contact">Contact</a></li>
     </ol>
-    <a class="btn menu-cta" href="#book">Book audit — $550</a>
+    <a class="btn menu-cta" href="#audit">Book your audit</a>
     <div class="menu-foot">
       <a href="https://www.instagram.com/mariaderoy_/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.linkedin.com/in/mariaderoy" target="_blank" rel="noopener">LinkedIn</a>
@@ -449,25 +642,17 @@ body.menu-open .totop,body.menu-open .tg{opacity:0;pointer-events:none}
     <div class="letter">
       <h2 class="hello-h reveal">Hello,</h2>
       <p class="hello-p reveal">you’ve landed on <em class="acc">Maria’s</em> website.</p>
-      <p class="hello-p reveal">I’m here to help you get your brand positioning right, so the right people choose you.</p>
+      <p class="hello-p reveal">I’m a brand strategist working at the intersection of consumer behaviour and brand building. I help brands earn trust, because trust is what people actually buy.</p>
       <p class="sign reveal">— Maria</p>
     </div>
-    <div class="cta-row reveal"><a class="btn" href="#book">Book audit</a><a class="btn ghost" href="#work-with-me">Work with me</a></div>
+    <div class="cta-row reveal"><a class="btn" href="#work-with-me">Work with me</a><a class="btn ghost" href="#thoughts">Read my thinking</a></div>
   </div>
 </section>
 
-<section class="hero" id="brand-audit">
-  <div class="wrap">
-    <p class="kicker reveal">Start here</p>
-    <h1 class="reveal ba-title">Brand <em class="acc">Audit</em></h1>
-    <p class="lead reveal">A one-to-one strategic audit of your brand, so your positioning is sharp, your niche is clear and the right audience chooses you.</p>
-    <div class="reveal"><a class="btn" href="#book">Book your audit — $550</a></div>
-  </div>
-</section>
 
 <section id="about" style="padding-top:40px">
   <div class="wrap">
-    <p class="kicker">About</p>
+    <p class="kicker">01 · About</p>
     <hr class="rule">
     <div class="about">
       <div class="reveal">
@@ -481,16 +666,45 @@ body.menu-open .totop,body.menu-open .tg{opacity:0;pointer-events:none}
       </div>
       <div class="reveal">
         <p>I’m Maria DeRoy, Managing Partner of DeRoy Group, a branding agency in Brussels and Paris.</p>
-        <p>My work sits where brand strategy, consumer behaviour and aesthetics meet. I’ve launched 110+ brands in 11 countries, across beauty, FMCG, consumer goods, HoReCa, B2C, luxury, tech and IT.</p>
-        <p>The Brand Audit brings that cross-industry experience to founders and solopreneurs who need clarity, not a six-figure agency engagement.</p>
+        <p>My work sits where brand strategy, behavioural science and aesthetics meet: I use evidence about how people decide to build brands they trust. I’ve launched 110+ brands in 11 countries, across beauty, FMCG, consumer goods, HoReCa, B2C, luxury, tech and IT.</p>
+        <p>Today I work with founders and leadership teams on positioning and launches, write about consumer behaviour every week, and teach it to students and companies.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="expertise">
+  <div class="wrap">
+    <p class="kicker">02 · Expertise</p>
+    <hr class="rule">
+    <h2 class="reveal">What I <em class="acc">do</em></h2>
+    <p class="sub reveal">Four areas I bring to every project, from a first audit to a full launch.</p>
+    <div class="exp-grid">
+      <div class="exp reveal"><span class="exp-n">01</span><h3>Brand strategy &amp; positioning</h3><p>Finding the one place in the customer’s mind a brand can own, and building the business case around it.</p><ul><li>Brand platform: pyramid, archetypes, positioning</li><li>Competitor positioning matrix · value proposition</li><li>TAM / SAM / SOM · strategy canvas · Porter, BCG, Kano</li><li>Pricing strategy · goal cascading · PESTEL / STEEPV</li></ul></div>
+      <div class="exp reveal"><span class="exp-n">02</span><h3>Consumer behaviour &amp; research</h3><p>Understanding why people choose, using evidence from behavioural science and real customers.</p><ul><li>In-depth interviews and insight mining</li><li>Field observation</li><li>Segmentation by insights and occasions</li><li>Persona development · social listening</li></ul></div>
+      <div class="exp reveal"><span class="exp-n">03</span><h3>Launch &amp; growth</h3><p>Taking the strategy to market and making it grow: from the first launch to the next stage of the brand.</p><ul><li>Product launch · new product development</li><li>Campaign rollout · communication strategy</li><li>Brand identity and guidelines</li><li>Rebranding for growing brands</li></ul></div>
+      <div class="exp reveal"><span class="exp-n">04</span><h3>Teaching</h3><p>Helping students and teams think about brands through how people actually behave.</p><ul><li>Guest lectures on consumer behaviour and branding</li><li>Corporate training</li><li>Workshops for leadership and marketing teams</li><li>Weekly essays on <a href="#thoughts">Thoughts</a></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="method" style="background:var(--bg2)">
+  <div class="wrap">
+    <p class="kicker">03 · How I think</p>
+    <hr class="rule">
+    <h2 class="reveal">Evidence first, <em class="acc">then</em> design</h2>
+    <div class="steps-4">
+      <div class="st reveal"><span class="exp-n">I</span><h3>Observe</h3><p>Shelves, feeds, interviews and data: what people actually do, not what they say.</p></div>
+      <div class="st reveal"><span class="exp-n">II</span><h3>Explain</h3><p>Find the behavioural mechanism behind it: reference points, costly signals, the health halo.</p></div>
+      <div class="st reveal"><span class="exp-n">III</span><h3>Hypothesise</h3><p>Turn it into a clear, testable bet for the brand, labelled as a hypothesis until it’s proven.</p></div>
+      <div class="st reveal"><span class="exp-n">IV</span><h3>Act</h3><p>Positioning, message, price and launch plan, presented so leadership can decide.</p></div>
     </div>
   </div>
 </section>
 
 <section id="map" style="background:var(--bg2)">
   <div class="wrap">
-    <p class="kicker">Where I’ve launched</p>
+    <p class="kicker">04 · Experience</p>
     <hr class="rule">
     <h2 class="reveal">110+ brands. <em class="acc">11 countries.</em></h2>
     <p class="countries-txt reveal">USA · Canada · UK · Ireland · France · Belgium · Netherlands · Spain · UAE · Saudi Arabia · Australia</p>
@@ -498,147 +712,114 @@ body.menu-open .totop,body.menu-open .tg{opacity:0;pointer-events:none}
   </div>
 </section>
 
+
 <section id="works" class="works">
   <div class="wrap">
-    <p class="kicker">Portfolio</p>
+    <p class="kicker">05 · Select works</p>
     <hr class="rule">
     <h2 class="reveal">Select <em class="acc">works</em></h2>
     <p class="sub reveal">Tap a project to open it.</p>
-    <div class="mosaic" id="mosaic"><button type="button" class="tile t-big has-img" data-i="0" style="--wb:#1a1714;--wf:#f3eee6;--wa:#e8b563"><img src="img/bader-photo.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span class="tm">No. 01</span><span class="tb"><span class="tn">Bader <em>of Vienna</em></span><span class="tt"><span>Luxury</span><span>B2C</span></span></span></button><button type="button" class="tile t-tall has-img" data-i="1" style="--wb:#5b2f23;--wf:#f6ece2;--wa:#f0c48a"><img src="img/kultura-cups.jpg" alt="" loading="lazy" style="object-position:50% 40%"><span class="tm">No. 02</span><span class="tb"><span class="tn"><em>Kultura</em></span><span class="tt"><span>HoReCa</span></span></span></button><button type="button" class="tile t-tall has-img" data-i="2" style="--wb:#e9dccb;--wf:#141210;--wa:#b5701f"><img src="img/storyheart-3.jpg" alt="" loading="lazy" style="object-position:60% 30%"><span class="tm">No. 03</span><span class="tb"><span class="tn">StoryHeart <em>Studio</em></span><span class="tt"><span>Service</span><span>Personal brand</span></span></span></button><button type="button" class="tile t-sm has-img" data-i="3" style="--wb:#2e3a30;--wf:#f1ece2;--wa:#d9c39a"><img src="img/bearden.jpg" alt="" loading="lazy" style="object-position:45% 55%"><span class="tm">No. 04</span><span class="tb"><span class="tn">Bear Den <em>Aspen</em></span><span class="tt"><span>HoReCa</span></span></span></button><button type="button" class="tile t-sm has-img" data-i="4" style="--wb:#2b2723;--wf:#f3eee6;--wa:#e8b563"><img src="img/bsc.jpg" alt="" loading="lazy" style="object-position:50% 45%"><span class="tm">No. 05</span><span class="tb"><span class="tn">BSC <em>Group</em></span><span class="tt"></span></span></button><button type="button" class="tile t-wide has-img" data-i="5" style="--wb:#f2e4dc;--wf:#141210;--wa:#a8603e"><img src="img/bioheal-jar.jpg" alt="" loading="lazy" style="object-position:50% 40%"><span class="tm">No. 06</span><span class="tb"><span class="tn">Bioheal <em>Boh</em></span><span class="tt"><span>Beauty</span></span></span></button></div>
+    <div class="mosaic" id="mosaic"><button type="button" class="tile t-big has-img" data-i="0" style="--wb:#1a1714;--wf:#f3eee6;--wa:#e8b563"><img src="img/bader-photo.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span class="tm">No. 01</span><span class="tb"><span class="tn">Bader <em>of Vienna</em></span><span class="tt"><span>Luxury</span><span>B2C</span></span></span></button><button type="button" class="tile t-tall has-img" data-i="1" style="--wb:#5b2f23;--wf:#f6ece2;--wa:#f0c48a"><img src="img/kultura-cups.jpg" alt="" loading="lazy" style="object-position:50% 40%"><span class="tm">No. 02</span><span class="tb"><span class="tn"><em>Kultura</em></span><span class="tt"><span>HoReCa</span></span></span></button><button type="button" class="tile t-tall has-img" data-i="2" style="--wb:#e9dccb;--wf:#141210;--wa:#b5701f"><img src="img/storyheart-3.jpg" alt="" loading="lazy" style="object-position:60% 30%"><span class="tm">No. 03</span><span class="tb"><span class="tn">StoryHeart <em>Studio</em></span><span class="tt"><span>Service</span><span>Personal brand</span></span></span></button><button type="button" class="tile t-sm has-img" data-i="3" style="--wb:#2e3a30;--wf:#f1ece2;--wa:#d9c39a"><img src="img/bearden.jpg" alt="" loading="lazy" style="object-position:45% 55%"><span class="tm">No. 04</span><span class="tb"><span class="tn">Bear Den <em>Aspen</em></span><span class="tt"><span>HoReCa</span></span></span></button><button type="button" class="tile t-sm has-img" data-i="4" style="--wb:#2b2723;--wf:#f3eee6;--wa:#e8b563"><img src="img/bsc.jpg" alt="" loading="lazy" style="object-position:50% 45%"><span class="tm">No. 05</span><span class="tb"><span class="tn">BSC <em>Group</em></span><span class="tt"></span></span></button><button type="button" class="tile t-wide has-img no-name" data-i="5" aria-label="Holic" style="--wb:#1F4A35;--wf:#F3EEE8;--wa:#E8B9AE"><img src="img/holic-face.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span class="tm">No. 06</span><span class="tb"><span class="tn"><em>Holic</em></span><span class="tt"><span>Beauty</span></span></span></button></div>
     <div class="cta-row"><a class="btn" href="#work-with-me">Work with me →</a></div>
   </div>
-  <div class="pm" id="pm" aria-hidden="true">
-    <div class="pm-bg" data-close></div>
-    <div class="pm-card" role="dialog" aria-modal="true" aria-labelledby="pmName">
-      <button type="button" class="pm-x" data-close aria-label="Close">×</button>
-      <div class="pm-gal" id="pmGal"></div>
-      <div class="pm-body">
-        <div class="meta"><span id="pmNo"></span><span>Select work</span></div>
-        <h3 id="pmName"></h3>
-        <div class="pm-tags" id="pmTags"></div>
-        <p id="pmDesc"></p>
-        <div class="pm-links" id="pmLinks"></div>
-        <div class="pm-nav"><button type="button" id="pmPrev">← Prev</button><a class="btn" href="#book" data-close>Book your audit</a><button type="button" id="pmNext">Next →</button></div>
-      </div>
-    </div>
-  </div>
 </section>
 
-<section id="for-you">
-  <div class="wrap">
-    <p class="kicker">Is this for you?</p>
-    <hr class="rule">
-    <h2 class="reveal" style="margin-bottom:56px">When an audit is <em class="acc">the right move</em></h2>
-    <div class="cases-list">
-      <div class="uc reveal"><i>01</i><div><h3>Your positioning isn’t <em>sharp enough</em></h3><p>People nod politely, then choose someone else. We find what makes you distinct, and say it plainly.</p></div></div>
-      <div class="uc reveal"><i>02</i><div><h3>You want to <em>increase sales</em></h3><p>Pinpoint where the brand leaks value, and which message and offer convert best.</p></div></div>
-      <div class="uc reveal"><i>03</i><div><h3>You want to reach a <em>new audience</em></h3><p>Understand who else should be buying, and how to speak to them without losing your identity.</p></div></div>
-      <div class="uc reveal"><i>04</i><div><h3>You need to <em>define your niche</em></h3><p>Stop being “for everyone.” Choose the territory where you can win.</p></div></div>
-    </div>
-  </div>
-</section>
 
-<section style="padding-top:0">
-  <div class="wrap">
-    <p class="kicker">Who it’s for</p>
-    <hr class="rule">
-    <h2 class="reveal" style="margin-bottom:48px">Two paths, <em class="acc">one audit</em></h2>
-    <div class="paths reveal">
-      <div class="path"><span class="tag">Business</span><h3>For those growing a <em>business</em></h3><p>Founders and small business owners: align name, message, visuals and experience so the brand scales beyond the founder.</p></div>
-      <div class="path"><span class="tag">Personal brand</span><h3>For those growing a <em>personal brand</em></h3><p>Experts, creators, consultants and coaches: shape a voice, look and story that is unmistakably yours, and become the name people look for.</p></div>
-    </div>
-    <div class="cta-row"><a class="btn" href="#book">Book your audit — $550</a></div>
-  </div>
-</section>
 
 <section id="cases" class="dark">
   <div class="wrap">
-    <div class="meta"><span>Library</span><span>mariaderoy.com</span><span>01 — 03</span></div>
+    <div class="meta"><span>06 · Thoughts</span><span>mariaderoy.com</span><span>01 — 06</span></div>
     <div style="height:56px"></div>
-    <h2 class="reveal">Be the brand others are <em class="acc">measured against.</em></h2>
-    <p class="sub reveal">Moncler is not just a jacket. Uniqlo is not just basics. Even honey can own a shelf.</p>
+    <h2 class="reveal">Thoughts on <em class="acc">how people choose</em></h2>
+    <p class="sub reveal">Essays on consumer behaviour and brands. Each one starts with a real observation and the mechanism behind it.</p>
     <div class="gallery">
       <div class="case">
-        <figure><img src="img/honey.jpg" alt="Case No. 01 slide: honeycomb on a plate, headline Pretty gets noticed, trusted gets bought" loading="lazy"></figure>
-        <div class="cm"><span>Case No. 01</span><span>Honey</span></div>
-        <h3>Pretty gets noticed. <em class="acc">Trusted gets bought.</em></h3>
-        <p>Three jars on one shelf, and why the one that signals trust wins the basket.</p>
-        <a class="more" href="#">Read full case <span>→</span></a>
+        <figure><img src="img/genz.jpg" alt="Case No. 06: Kermit wrapped in a duvet" loading="lazy"></figure>
+        <div class="cm"><span>Case No. 06</span><span>Gen Z vs millennials</span></div>
+        <h3>Millennial brands rented attention. <em class="acc">Gen Z brands own it.</em></h3>
+        <p>From cheap clicks to social first: what changed between Glossier and Rhode.</p>
+        <p class="mech">Mechanism: owned vs rented attention</p>
+        <a class="more" href="#case-06">Read the essay <span>→</span></a>
       </div>
       <div class="case">
-        <figure><img src="img/moncler.jpg" alt="Case No. 02 slide: Moncler and Uniqlo puffer jackets side by side" loading="lazy"></figure>
-        <div class="cm"><span>Case No. 02</span><span>Moncler × Uniqlo</span></div>
-        <h3>Think puffer jacket. <em class="acc">Two brands come to mind.</em></h3>
-        <p>How two opposite positions each became the reference point of one category.</p>
-        <a class="more" href="#">Read full case <span>→</span></a>
+        <figure><img src="img/anthropic.jpg" alt="Case No. 05: still from Anthropic’s Super Bowl film" loading="lazy"></figure>
+        <div class="cm"><span>Case No. 05</span><span>Anthropic</span></div>
+        <h3>The largest IPO in history. <em class="acc">Built on trust.</em></h3>
+        <p>What Anthropic did right from the beginning. Capability gets attention. Trust gets the contract.</p>
+        <p class="mech">Mechanism: trust and consistency</p>
+        <a class="more" href="#case-05">Read the essay <span>→</span></a>
       </div>
       <div class="case">
-        <figure><img src="img/fibre.jpg" alt="Case No. 03 slide: lettuce wearing pink sunglasses, headline Protein crossed out, Fibre" loading="lazy"></figure>
+        <figure><img src="img/rhode.jpg" alt="Case No. 04: Rhode lip product, fur hood" loading="lazy"></figure>
+        <div class="cm"><span>Case No. 04</span><span>Marketing budgets</span></div>
+        <h3>The 50/50 rule. <em class="acc">Different currencies.</em></h3>
+        <p>Why marketing should be half of your project budget in 2027, and why half doesn’t mean cash. Rhode, Salt &amp; Stone, Poppi.</p>
+        <p class="mech">Lens: resource allocation</p>
+        <a class="more" href="#case-04">Read the essay <span>→</span></a>
+      </div>
+      <div class="case">
+        <figure><img src="img/case03.jpg" alt="Case No. 03: lettuce wearing pink sunglasses" loading="lazy"></figure>
         <div class="cm"><span>Case No. 03</span><span>Fibre</span></div>
         <h3><s style="opacity:.55">Protein.</s> <em class="acc">Fibre.</em></h3>
         <p>The nutrient everyone is now obsessed with, and how brands like Oatly ride a shift in desire.</p>
-        <a class="more" href="#">Read full case <span>→</span></a>
+        <p class="mech">Mechanism: isolation effect, health halo</p>
+        <a class="more" href="#case-03">Read the essay <span>→</span></a>
+      </div>
+      <div class="case">
+        <figure><img src="img/case02.jpg" alt="Case No. 02: Moncler sunglasses campaign in the mountains" loading="lazy"></figure>
+        <div class="cm"><span>Case No. 02</span><span>Moncler × Uniqlo</span></div>
+        <h3>Think puffer jacket. <em class="acc">Two brands come to mind.</em></h3>
+        <p>How two opposite positions each became the reference point of one category.</p>
+        <p class="mech">Mechanism: reference dependence</p>
+        <a class="more" href="#case-02">Read the essay <span>→</span></a>
+      </div>
+      <div class="case">
+        <figure><img src="img/case01.jpg" alt="Case No. 01: croissant and coffee on a branded tray" loading="lazy"></figure>
+        <div class="cm"><span>Case No. 01</span><span>Honey</span></div>
+        <h3>Pretty gets noticed. <em class="acc">Trusted gets bought.</em></h3>
+        <p>Three jars on one shelf, and why the one that signals trust wins the basket.</p>
+        <p class="mech">Mechanism: costly signalling</p>
+        <a class="more" href="#case-01">Read the essay <span>→</span></a>
       </div>
     </div>
     <div class="gdots" id="gdots"></div>
-    <div class="lib-link"><a href="#library">Explore the library <span>→</span></a></div>
+    <div class="lib-link"><a href="#thoughts">Read all thoughts <span>→</span></a></div>
     <div class="goals"><a class="btn" href="https://mariaderoy.substack.com" target="_blank" rel="noopener">Subscribe to my Substack ↗</a></div>
   </div>
 </section>
 
-<section id="meaning">
+
+
+
+
+
+<section id="kind-words">
   <div class="wrap">
-    <p class="kicker">The audit</p>
+    <p class="kicker">07 · Kind words</p>
     <hr class="rule">
-    <h2 class="reveal">What’s <em class="acc">inside</em></h2>
-    <p class="sub reveal">The tools behind every audit. Tap one to see what it does for you.</p>
-    <div class="cloud" id="cloud"></div>
-    <div class="meaning" id="meaningOut"><b id="mw">Competitor research</b><p id="mt">Who you’re really up against, what they promise and the gap you can own.</p></div>
+    <figure class="testi">
+      <span class="qmark" aria-hidden="true">“</span>
+      <blockquote>
+        <p class="lead-q">Maria was such a dream to work with!</p>
+        <p>I appreciated the high-touch communication, quickness to help with anything and everything through the entire process, and the thoroughness of the process.</p>
+        <p>Maria took a lot of time to understand me, my brand, and my goals, helped me develop the perfect logo and brand suite for StoryHeart, and did all the heavy lifting of launching a beautiful custom site. She went above and beyond to help me with content, too.</p>
+        <p class="lead-q">Couldn’t be happier with the outcome!”</p>
+      </blockquote>
+      <figcaption><span><b class="tname">Kimberly</b>StoryHeart Studio</span><a href="#works">See the project →</a></figcaption>
+    </figure>
   </div>
 </section>
 
-<section style="background:var(--bg2)">
+<section id="ways" style="background:var(--bg2)">
   <div class="wrap">
-    <p class="kicker">How it works</p>
+    <p class="kicker">08 · Work together</p>
     <hr class="rule">
-    <div class="steps">
-      <div class="step reveal"><b>I</b><h3>Book a slot</h3><p>Book your audit and choose a time that suits you.</p></div>
-      <div class="step reveal"><b>II</b><h3>Zoom call</h3><p>We go through your brand together: positioning, audience, messaging and visuals.</p></div>
-      <div class="step reveal"><b>III</b><h3>PDF deck</h3><p>You receive a deck with findings and priorities, plus 30 days of chat support.</p></div>
+    <h2 class="reveal">Ways to <em class="acc">work together</em></h2>
+    <div class="ways">
+      <a class="way reveal" href="#work-with-me"><span class="exp-n">01</span><h3>Brand launch &amp; rebranding</h3><p>Strategy, identity and launch plan for new and growing brands.</p><span class="way-go">Work with me →</span></a>
+      <a class="way reveal" href="#audit"><span class="exp-n">02</span><h3>Brand audit</h3><p>A focused review of your positioning, audience and story. The best place to start.</p><span class="way-go">Book your audit →</span></a>
+      <a class="way reveal" href="#teaching"><span class="exp-n">03</span><h3>Workshops &amp; lectures</h3><p>Consumer behaviour and brand strategy for teams, universities and business schools.</p><span class="way-go">Teaching →</span></a>
     </div>
-  </div>
-</section>
-
-<section class="offer" id="book">
-  <div class="wrap">
-    <div class="box reveal">
-      <div class="meta"><span>One product</span><span>One price</span></div>
-      <h2 style="font-size:clamp(44px,8vw,64px)">Brand <em class="acc">Audit</em></h2>
-      <div class="price">$550</div>
-      <div class="mute" style="font-size:13px;letter-spacing:.24em;text-transform:uppercase">one-time</div>
-      <p class="deliv">Delivered as a PDF deck</p>
-      <ul>
-        <li>Positioning &amp; differentiation review</li>
-        <li>Audience &amp; niche assessment</li>
-        <li>Messaging and visual identity feedback</li>
-        <li>Prioritised recommendations</li>
-      </ul>
-      <div class="plus">+ 30 days of <em class="acc">chat support</em></div>
-      <a class="btn" id="payBtn" href="https://buy.stripe.com/14A5kD29ZdBIagcbb1dUY01">Book your Brand Audit</a>
-      <p class="paynote" id="payNote" hidden>Secure payment by Stripe · card, Apple Pay, Google Pay</p>
-    </div>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap" style="max-width:760px">
-    <p class="kicker">Questions</p>
-    <hr class="rule">
-    <details><summary>Who is the audit for?</summary><p>Small business owners, founders, creators and solopreneurs, with a business or personal brand.</p></details>
-    <details><summary>I’m just starting. Is it too early?</summary><p>No. An audit at the start helps you choose your niche and position before you invest in visuals.</p></details>
-    <details><summary>What industries do you work with?</summary><p>Beauty, FMCG, consumer goods, HoReCa, B2C, luxury, tech and IT, and the principles apply to any category.</p></details>
-    <details><summary>What happens after I book?</summary><p>You’ll receive a link to choose a time slot for our Zoom call.</p></details>
-    <details><summary>How does the audit work?</summary><p>We start with a Zoom call and go through your brand together. After the call, you receive a PDF deck with the findings and prioritised recommendations, plus 30 days of chat support for any questions.</p></details>
   </div>
 </section>
 
@@ -660,13 +841,116 @@ body.menu-open .totop,body.menu-open .tg{opacity:0;pointer-events:none}
 
 </main>
 
-<main id="page-library" class="page" hidden>
+
+<main id="page-audit" class="page" hidden>
+<section class="hero" id="brand-audit">
+  <div class="wrap">
+    <p class="kicker reveal">Start here</p>
+    <h1 class="reveal ba-title">Brand <em class="acc">Audit</em></h1>
+    <p class="lead reveal">A one-to-one strategic audit of your brand, so your positioning is sharp, your niche is clear and the right audience chooses you.</p>
+    <div class="reveal"><a class="btn" href="#book">Book your audit</a></div>
+  </div>
+</section>
+<section id="for-you">
+  <div class="wrap">
+    <p class="kicker">Is this for you?</p>
+    <hr class="rule">
+    <h2 class="reveal" style="margin-bottom:56px">When an audit is <em class="acc">the right move</em></h2>
+    <div class="cases-list">
+      <div class="uc reveal"><i>01</i><div><h3>Your positioning isn’t <em>sharp enough</em></h3><p>People nod politely, then choose someone else. We find what makes you distinct, and say it plainly.</p></div></div>
+      <div class="uc reveal"><i>02</i><div><h3>You want to <em>increase sales</em></h3><p>Pinpoint where the brand leaks value, and which message and offer convert best.</p></div></div>
+      <div class="uc reveal"><i>03</i><div><h3>You want to reach a <em>new audience</em></h3><p>Understand who else should be buying, and how to speak to them without losing your identity.</p></div></div>
+      <div class="uc reveal"><i>04</i><div><h3>You need to <em>define your niche</em></h3><p>Stop being “for everyone.” Choose the territory where you can win.</p></div></div>
+    </div>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker">Who it’s for</p>
+    <hr class="rule">
+    <h2 class="reveal" style="margin-bottom:48px">Two paths, <em class="acc">one audit</em></h2>
+    <div class="paths reveal">
+      <div class="path"><span class="tag">Business</span><h3>For those growing a <em>business</em></h3><p>Founders and small business owners: align name, message, visuals and experience so the brand scales beyond the founder.</p></div>
+      <div class="path"><span class="tag">Personal brand</span><h3>For those growing a <em>personal brand</em></h3><p>Experts, creators, consultants and coaches: shape a voice, look and story that is unmistakably yours, and become the name people look for.</p></div>
+    </div>
+    <div class="cta-row"><a class="btn" href="#book">Book your audit — $550</a></div>
+  </div>
+</section>
+<section id="meaning">
+  <div class="wrap">
+    <p class="kicker">The audit</p>
+    <hr class="rule">
+    <h2 class="reveal">What’s <em class="acc">inside</em></h2>
+    <p class="sub reveal">The tools behind every audit. Tap one to see what it does for you.</p>
+    <div class="cloud" id="cloud"></div>
+    <div class="meaning" id="meaningOut"><b id="mw">Competitor research</b><p id="mt">Who you’re really up against, what they promise and the gap you can own.</p></div>
+  </div>
+</section>
+<section id="inside" class="inside">
+  <div class="wrap">
+    <p class="kicker">Inside an audit</p>
+    <hr class="rule">
+    <h2 class="reveal">What you <em class="acc">receive</em></h2>
+    <p class="sub reveal">Excerpts from a real strategy deck: a gel polish brand launching in Germany.</p>
+    <div class="rec reveal" id="rec" role="img" aria-label="Scrolling through excerpts of a brand strategy deck">
+      <div class="rec-bar"><span class="rec-dot"></span><span class="rec-dot"></span><span class="rec-dot"></span><span class="rec-file">AESTE_strategy.pdf</span><span class="rec-live">● REC</span></div>
+      <div class="rec-screen"><div class="rec-stack"><div class="rec-item"><img src="img/aeste-01.jpg" alt="Audit slide: Cover"></div><div class="rec-item"><img src="img/aeste-core.jpg" alt="Audit slide: Brand core"></div><div class="rec-item"><img src="img/aeste-map.jpg" alt="Audit slide: Positioning map"></div><div class="rec-item"><img src="img/aeste-prices.jpg" alt="Audit slide: Price audit"></div><div class="rec-item"><img src="img/aeste-archetype.jpg" alt="Audit slide: Archetype"></div><div class="rec-item"><img src="img/aeste-mood.jpg" alt="Audit slide: Moodboard"></div><div class="rec-item"><img src="img/aeste-tov.jpg" alt="Audit slide: Tone of voice"></div><div class="rec-item"><img src="img/aeste-visual.jpg" alt="Audit slide: Visual code"></div><div class="rec-item"><img src="img/aeste-01.jpg" alt="Audit slide: Cover"></div></div></div>
+    </div>
+    <ol class="rec-list"><li>01 · Cover</li><li>02 · Brand core</li><li>03 · Positioning map</li><li>04 · Price audit</li><li>05 · Archetype</li><li>06 · Moodboard</li><li>07 · Tone of voice</li><li>08 · Visual code</li></ol>
+    <p class="ins-note">40 slides · competitors, prices, audiences, archetype and launch plan · tap to pause</p>
+  </div>
+</section>
+<section style="background:var(--bg2)">
+  <div class="wrap">
+    <p class="kicker">How it works</p>
+    <hr class="rule">
+    <div class="steps">
+      <div class="step reveal"><b>I</b><h3>Book a slot</h3><p>Book your audit and choose a time that suits you.</p></div>
+      <div class="step reveal"><b>II</b><h3>Zoom call</h3><p>We go through your brand together: positioning, audience, messaging and visuals.</p></div>
+      <div class="step reveal"><b>III</b><h3>PDF deck</h3><p>You receive a deck with findings and priorities, plus 30 days of chat support.</p></div>
+    </div>
+  </div>
+</section>
+<section class="offer" id="book">
+  <div class="wrap">
+    <div class="box reveal">
+      <div class="meta"><span>Brand audit</span><span>Zoom + PDF deck</span></div>
+      <h2 style="font-size:clamp(44px,8vw,64px)">Brand <em class="acc">Audit</em></h2>
+      <div class="price">$550</div>
+      <p class="mute" style="margin:14px 0 0">A one-to-one strategic review of your brand.</p>
+      <p class="deliv">Delivered as a PDF deck</p>
+      <ul>
+        <li>Positioning &amp; differentiation review</li>
+        <li>Audience &amp; niche assessment</li>
+        <li>Messaging and visual identity feedback</li>
+        <li>Prioritised recommendations</li>
+      </ul>
+      <div class="plus">+ 30 days of <em class="acc">chat support</em></div>
+      <a class="btn" id="payBtn" href="https://buy.stripe.com/14A5kD29ZdBIagcbb1dUY01">Book your audit</a>
+      <p class="paynote" id="payNote" hidden>Secure payment by Stripe · card, Apple Pay, Google Pay</p>
+    </div>
+  </div>
+</section>
+<section id="faq">
+  <div class="wrap" style="max-width:760px">
+    <p class="kicker">Questions</p>
+    <hr class="rule">
+    <details><summary>Who is the audit for?</summary><p>Small business owners, founders, creators and solopreneurs, with a business or personal brand.</p></details>
+    <details><summary>I’m just starting. Is it too early?</summary><p>No. An audit at the start helps you choose your niche and position before you invest in visuals.</p></details>
+    <details><summary>What industries do you work with?</summary><p>Beauty, FMCG, consumer goods, HoReCa, B2C, luxury, tech and IT, and the principles apply to any category.</p></details>
+    <details><summary>What happens after I book?</summary><p>You’ll receive a link to choose a time slot for our Zoom call.</p></details>
+    <details><summary>How does the audit work?</summary><p>We start with a Zoom call and go through your brand together. After the call, you receive a PDF deck with the findings and prioritised recommendations, plus 30 days of chat support for any questions.</p></details>
+  </div>
+</section>
+</main>
+
+<main id="page-thoughts" class="page" hidden>
 <section class="page-hero dark" style="padding-bottom:40px">
   <div class="wrap">
-    <div class="meta"><span>Library</span><span>Cases 01 — 03</span></div>
-    <p class="kicker" style="margin-top:56px;color:#f3eee6">Library</p>
+    <div class="meta"><span>Thoughts</span><span>01 — 06</span></div>
+    <p class="kicker" style="margin-top:56px;color:#f3eee6">Thoughts</p>
     <hr class="rule">
-    <h1 style="color:#f3eee6">The <em class="acc">Library</em></h1>
+    <h1 style="color:#f3eee6"><em class="acc">Thoughts</em></h1>
     <p class="sub">Brand cases, decoded: what people choose, and why.</p>
   </div>
 </section>
@@ -674,28 +958,301 @@ body.menu-open .totop,body.menu-open .tg{opacity:0;pointer-events:none}
   <div class="wrap">
     <div class="lib-grid">
       <div class="case">
-        <figure><img src="img/honey.jpg" alt="Case No. 01 slide: honeycomb on a plate, headline Pretty gets noticed, trusted gets bought" loading="lazy"></figure>
-        <div class="cm"><span>Case No. 01</span><span>Honey</span></div>
-        <h3>Pretty gets noticed. <em class="acc">Trusted gets bought.</em></h3>
-        <p>Three jars on one shelf, and why the one that signals trust wins the basket.</p>
-        <a class="more" href="#">Read full case <span>→</span></a>
+        <figure><img src="img/genz.jpg" alt="Case No. 06: Kermit wrapped in a duvet" loading="lazy"></figure>
+        <div class="cm"><span>Case No. 06</span><span>Gen Z vs millennials</span></div>
+        <h3>Millennial brands rented attention. <em class="acc">Gen Z brands own it.</em></h3>
+        <p>From cheap clicks to social first: what changed between Glossier and Rhode.</p>
+        <p class="mech">Mechanism: owned vs rented attention</p>
+        <a class="more" href="#case-06">Read the essay <span>→</span></a>
       </div>
       <div class="case">
-        <figure><img src="img/moncler.jpg" alt="Case No. 02 slide: Moncler and Uniqlo puffer jackets side by side" loading="lazy"></figure>
-        <div class="cm"><span>Case No. 02</span><span>Moncler × Uniqlo</span></div>
-        <h3>Think puffer jacket. <em class="acc">Two brands come to mind.</em></h3>
-        <p>How two opposite positions each became the reference point of one category.</p>
-        <a class="more" href="#">Read full case <span>→</span></a>
+        <figure><img src="img/anthropic.jpg" alt="Case No. 05: still from Anthropic’s Super Bowl film" loading="lazy"></figure>
+        <div class="cm"><span>Case No. 05</span><span>Anthropic</span></div>
+        <h3>The largest IPO in history. <em class="acc">Built on trust.</em></h3>
+        <p>What Anthropic did right from the beginning. Capability gets attention. Trust gets the contract.</p>
+        <p class="mech">Mechanism: trust and consistency</p>
+        <a class="more" href="#case-05">Read the essay <span>→</span></a>
       </div>
       <div class="case">
-        <figure><img src="img/fibre.jpg" alt="Case No. 03 slide: lettuce wearing pink sunglasses, headline Protein crossed out, Fibre" loading="lazy"></figure>
+        <figure><img src="img/rhode.jpg" alt="Case No. 04: Rhode lip product, fur hood" loading="lazy"></figure>
+        <div class="cm"><span>Case No. 04</span><span>Marketing budgets</span></div>
+        <h3>The 50/50 rule. <em class="acc">Different currencies.</em></h3>
+        <p>Why marketing should be half of your project budget in 2027, and why half doesn’t mean cash. Rhode, Salt &amp; Stone, Poppi.</p>
+        <p class="mech">Lens: resource allocation</p>
+        <a class="more" href="#case-04">Read the essay <span>→</span></a>
+      </div>
+      <div class="case">
+        <figure><img src="img/case03.jpg" alt="Case No. 03: lettuce wearing pink sunglasses" loading="lazy"></figure>
         <div class="cm"><span>Case No. 03</span><span>Fibre</span></div>
         <h3><s style="opacity:.55">Protein.</s> <em class="acc">Fibre.</em></h3>
         <p>The nutrient everyone is now obsessed with, and how brands like Oatly ride a shift in desire.</p>
-        <a class="more" href="#">Read full case <span>→</span></a>
+        <p class="mech">Mechanism: isolation effect, health halo</p>
+        <a class="more" href="#case-03">Read the essay <span>→</span></a>
+      </div>
+      <div class="case">
+        <figure><img src="img/case02.jpg" alt="Case No. 02: Moncler sunglasses campaign in the mountains" loading="lazy"></figure>
+        <div class="cm"><span>Case No. 02</span><span>Moncler × Uniqlo</span></div>
+        <h3>Think puffer jacket. <em class="acc">Two brands come to mind.</em></h3>
+        <p>How two opposite positions each became the reference point of one category.</p>
+        <p class="mech">Mechanism: reference dependence</p>
+        <a class="more" href="#case-02">Read the essay <span>→</span></a>
+      </div>
+      <div class="case">
+        <figure><img src="img/case01.jpg" alt="Case No. 01: croissant and coffee on a branded tray" loading="lazy"></figure>
+        <div class="cm"><span>Case No. 01</span><span>Honey</span></div>
+        <h3>Pretty gets noticed. <em class="acc">Trusted gets bought.</em></h3>
+        <p>Three jars on one shelf, and why the one that signals trust wins the basket.</p>
+        <p class="mech">Mechanism: costly signalling</p>
+        <a class="more" href="#case-01">Read the essay <span>→</span></a>
       </div>
     </div>
     <div class="cta-row"><a class="btn lightbtn" href="#subscribe">Get new cases by email</a><a class="btn lightbtn ghostd" href="#book">Book your audit</a></div>
+  </div>
+</section>
+</main>
+
+
+<main id="page-case-06" class="page article" hidden>
+<section class="art-hero">
+  <div class="wrap art-wrap">
+    <a class="art-back" href="#thoughts">← All thoughts</a>
+    <div class="meta" style="margin-top:28px"><span>Case No. 06 · Gen Z vs millennials</span><span>November 2026</span></div>
+    <h1>Millennial brands rented attention. Gen Z brands own it.</h1>
+    <p class="art-sub">What changed between cheap clicks and social first, and what it means for a brand launching in 2027.</p>
+    <p class="art-by">By Maria DeRoy · Mechanism: owned vs rented attention</p>
+  </div>
+  <div class="wrap art-wrap"><figure class="art-cover"><img src="img/genz.jpg" alt="Case No. 06 cover"></figure></div>
+</section>
+<section class="art-body">
+  <div class="wrap art-wrap">
+<h2>Where I started</h2>
+<p>I’ve been in branding for almost ten years. My view of the industry was shaped by the brands that ran the landscape back then: Warby Parker, Casper, Allbirds, Glossier.</p>
+<p>Until they didn’t.</p>
+<p>So I talked it through with my husband, who has twice my industry experience. That’s where the age gap comes in handy. Here’s what we came up with.</p>
+<h2>Money got cheap</h2>
+<p>After 2008, interest rates sat near zero. Venture capital poured into direct-to-consumer brands, growing from $60 billion in 2012 to $643 billion in 2021, and a lot of it went straight into Facebook and Instagram ads.</p>
+<h2>The cheap-click era</h2>
+<p>For a while, clicks could build a brand. Warby Parker went public with just 13% brand awareness. Reaching thousands of people for a few dollars on Facebook made up the difference.</p>
+<p>Covid pushed shopping online, and 2021 was a record year for DTC listings. It was the peak, not the end.</p>
+<h2>Then the clicks got expensive</h2>
+<p>In 2021, Apple let iPhone users opt out of tracking. Click-through on Meta’s conversion-optimised ads fell by 37%, and the firms most dependent on Meta lost revenue. In 2022, interest rates went up, and the cheap money was gone too.</p>
+<h2>The new playbook</h2>
+<p>Millennial brands rented attention. Gen Z brands own it. Rhode grew on a founder’s audience. Salt & Stone grew on collaborations, without venture capital. Poppi went TikTok first, and only then to the Super Bowl.</p>
+<p>Founder, community and content come first. Paid ads come second. This is my reading of two eras of brands, not a research finding: “Gen Z vs millennial” is a label for the times they grew up in.</p>
+<h2>Clicks can be bought</h2>
+<p>In 2027, social isn’t a channel anymore. It’s where your brand starts.</p>
+<p>So the question for any founder is simple: is your brand renting attention, or owning it?</p>
+<blockquote class="art-q">Clicks can be bought. Attention has to be earned.</blockquote>
+
+    <div class="art-about"><img src="img/maria.jpg" alt="Maria DeRoy"><p><b>Hi, I’m Maria,</b> a brand strategist and consumer behaviour specialist with 10 years in premium and luxury branding. I write about how brands earn attention and trust.</p></div>
+    <div class="cta-row" style="justify-content:flex-start"><a class="btn" href="#subscribe">Subscribe</a><a class="btn ghost" href="https://mariaderoy.substack.com" target="_blank" rel="noopener">Read on Substack ↗</a></div>
+    <details class="art-src"><summary>Sources</summary><ul><li><a href="https://www.cnbc.com/2024/02/10/why-direct-to-consumer-darlings-casper-allbirds-peloton-now-struggle.html" target=_blank rel=noopener>CNBC: Why direct-to-consumer darlings such as Casper, Allbirds and Peloton are now struggling (2024)</a></li><li><a href="https://www.cnbc.com/2022/03/14/the-direct-to-consumer-craze-is-slamming-into-reality.html" target=_blank rel=noopener>CNBC: The direct-to-consumer craze is slamming into reality (2022)</a></li><li><a href="https://pubsonline.informs.org/doi/10.1287/mnsc.2024.06600" target=_blank rel=noopener>Aridor et al., Management Science (2025): Evaluating the impact of privacy regulation on e-commerce firms</a></li></ul></details>
+    <nav class="art-nav"><span></span><a href="#case-05">Case No. 05 →</a></nav>
+  </div>
+</section>
+</main>
+
+<main id="page-case-05" class="page article" hidden>
+<section class="art-hero">
+  <div class="wrap art-wrap">
+    <a class="art-back" href="#thoughts">← All thoughts</a>
+    <div class="meta" style="margin-top:28px"><span>Case No. 05 · Anthropic</span><span>November 2026</span></div>
+    <h1>Built on trust</h1>
+    <p class="art-sub">Anthropic did the largest IPO in history. Here’s what it did right from the beginning, and why I think it will win the race.</p>
+    <p class="art-by">By Maria DeRoy · Mechanism: trust and consistency</p>
+  </div>
+  <div class="wrap art-wrap"><figure class="art-cover"><img src="img/anthropic.jpg" alt="Case No. 05 cover"></figure></div>
+</section>
+<section class="art-body">
+  <div class="wrap art-wrap">
+<h2>The biggest debut ever</h2>
+<p>In November 2026, Anthropic raised $81.3 billion in its IPO, the largest in history, ahead of SpaceX’s $75 billion in June. The shares were priced at $83, above the $70–78 range, and demand was close to seven times the shares on offer. The company is valued at about $1.5 trillion.</p>
+<p>It was founded in 2021 by seven co-founders. Five years.</p>
+<p>I don’t want to talk about the money. I want to talk about what they did right from the beginning, because most of it works for brands far smaller than this one.</p>
+<h2>Human first</h2>
+<p>Anthropic is a public benefit corporation, and its brand has one story: AI that amplifies people, not replaces them.</p>
+<p>In a category where most of the conversation is about what machines will take away from us, they put the person at the centre. The person is the hero. Claude is the thinking partner.</p>
+<h2>Listening at scale</h2>
+<p>In December 2025, Anthropic invited every Claude user to sit down with an AI interviewer. In one week, 80,508 people in 159 countries and 70 languages told them what they want from AI, and what they don’t.</p>
+<p>The most common hope was professional excellence. The most common worry was unreliability, named by 26.7% of people.</p>
+<p>Then they published it, fears included. Most brands run a survey and keep the uncomfortable half to themselves. (A fair caveat, which Anthropic makes too: these were active Claude users, not a representative sample.)</p>
+<h2>A role, not a feature</h2>
+<p>In September 2025, Anthropic launched its first brand campaign, “Keep thinking”, made with the agency Mother. It didn’t list features. It gave Claude a role: a thinking partner, not a shortcut.</p>
+<p>In February 2026 they took it to the Super Bowl with a promise rather than a demo: “Ads are coming to AI. But not to Claude.”</p>
+<p>Not every film landed with everyone. A later spot drew mixed reactions online. But the idea never changed, and that consistency is what builds a brand.</p>
+<h2>Why I think they’ll win the race</h2>
+<p>My hypothesis rests on three things. Focus: they chose the customers who pay, businesses and developers. Trust: in a category people fear, trust is the product. Consistency: one idea, repeated in the product, the research and the advertising.</p>
+<p>The numbers point the same way. Menlo Ventures estimates that Anthropic’s share of enterprise spend on AI model APIs grew from 12% in 2023 to 55% in 2026. OpenAI went from 50% to 31%. Google is at 9%, and xAI’s Grok and open-source models together are just under 5%. Menlo is an Anthropic investor, so read these numbers with that in mind.</p>
+<p>It isn’t a sure bet. The prospectus shows a $104 billion net loss in the first nine months of 2026. The race is far from over.</p>
+<h2>Capability gets attention</h2>
+<p>At the start of my career, I believed the best product always wins. Now I understand something different.</p>
+<p>People notice the smartest tool. They sign with the one they trust. The same is true for a skincare brand, a restaurant or a consultancy.</p>
+<blockquote class="art-q">Capability gets attention. Trust gets the contract.</blockquote>
+
+    <div class="art-about"><img src="img/maria.jpg" alt="Maria DeRoy"><p><b>Hi, I’m Maria,</b> a brand strategist and consumer behaviour specialist with 10 years in premium and luxury branding. I write about how brands earn attention and trust.</p></div>
+    <div class="cta-row" style="justify-content:flex-start"><a class="btn" href="#subscribe">Subscribe</a><a class="btn ghost" href="https://mariaderoy.substack.com" target="_blank" rel="noopener">Read on Substack ↗</a></div>
+    <details class="art-src"><summary>Sources</summary><ul><li><a href="https://aljazeera.com/economy/2026/11/19/anthropic-raises-81-3bn-in-biggest-ipo-of-all-time" target=_blank rel=noopener>Al Jazeera: Anthropic raises $81.3bn in biggest IPO of all time</a></li><li><a href="https://www.renaissancecapital.com/IPO-Center/News/122776/Anthropic-prices-upsized-IPO-at-$83-above-the-range" target=_blank rel=noopener>Renaissance Capital: Anthropic prices upsized IPO at $83, above the range</a></li><li><a href="https://www.anthropic.com/81k-interviews" target=_blank rel=noopener>Anthropic: What 81,000 people want from AI</a></li><li><a href="https://www.axios.com/2025/09/18/anthropic-brand-campaign-claude" target=_blank rel=noopener>Axios: “Keep thinking”, Anthropic’s first brand campaign</a></li><li><a href="https://www.mediapost.com/publications/article/412538/anthropic-reveals-first-super-bowl-ad-looks-for-s.html" target=_blank rel=noopener>MediaPost: Anthropic’s first Super Bowl ad</a></li><li><a href="https://fourweekmba.com/ai-anthropics-enterprise-api-share-is-now-6x-googles-at-55/" target=_blank rel=noopener>FourWeekMBA on Menlo Ventures, The State of Enterprise AI (2026)</a></li></ul></details>
+    <nav class="art-nav"><a href="#case-06">← Case No. 06</a><a href="#case-04">Case No. 04 →</a></nav>
+  </div>
+</section>
+</main>
+
+<main id="page-case-04" class="page article" hidden>
+<section class="art-hero">
+  <div class="wrap art-wrap">
+    <a class="art-back" href="#thoughts">← All thoughts</a>
+    <div class="meta" style="margin-top:28px"><span>Case No. 04 · Marketing budgets</span><span>November 2026</span></div>
+    <h1>The 50/50 rule</h1>
+    <p class="art-sub">Why marketing should be half of your project budget in 2027, and why half doesn’t mean cash.</p>
+    <p class="art-by">By Maria DeRoy · Lens: resource allocation</p>
+  </div>
+  <div class="wrap art-wrap"><figure class="art-cover"><img src="img/rhode.jpg" alt="Case No. 04 cover"></figure></div>
+</section>
+<section class="art-body">
+  <div class="wrap art-wrap">
+<h2>The reasonable benchmark</h2>
+<p>Traditionally, allocating 15–20% of a project’s overall budget to marketing was considered a reasonable benchmark.</p>
+<p>But I think it’s time to reconsider that approach. We are operating in a turbulent economy, with increasingly unpredictable consumer behaviour, higher competition for attention and growing uncertainty around demand. 2027 won’t be a traditional year.</p>
+<h2>Which half?</h2>
+<p>There is that famous line traditionally attributed to John Wanamaker: “Half the money I spend on advertising is wasted; the trouble is I don’t know which half.”</p>
+<p>A century later, we are still trying to figure out which half.</p>
+<h2>Half your resources, not half your cash</h2>
+<p>My suggestion for 2027 is to start thinking about your project budget differently: 50% producing, 50% promoting.</p>
+<p>And no, this doesn’t mean spending half of your cash on advertising. Think about promotion as a resource allocation exercise. Your financial resources are one thing. But you also have time resources (creating content, building relationships, communicating with your audience), social resources (partnerships, collaborations, community and word of mouth) and creative resources (storytelling, PR, organic distribution and making your product worth talking about).</p>
+<h2>Three brands, one principle</h2>
+<p>Rhode launched in 2022. It reached $212M in net sales in the 12 months to March 2025 and was acquired by e.l.f. Beauty for up to $1B. Its marketing spend was reported at around $22.6M, about 11% of sales. The rest of its promotion is social capital: a founder with an audience, content and community.</p>
+<p>Salt & Stone launched in 2017. It never took venture capital and reached $165M in revenue in 2025, about 40% of it direct-to-consumer. It doesn’t disclose its marketing spend, but you can see where the effort goes: collaborations with Aritzia and Cherry, an Aspen Mountain takeover, a campaign with an Olympic skier. In 2026, Advent International bought a majority stake.</p>
+<p>Poppi pitched on Shark Tank in 2018. It built a TikTok-first community with more than 3 billion views, then ran two Super Bowl ads, and was acquired by PepsiCo for $1.95B. Its revenue was reported at over $500M; its marketing spend was never disclosed.</p>
+<h2>Different currencies</h2>
+<p>Promotion is not an afterthought. It is an integral part of bringing a product to market.</p>
+<p>And even with all these resources allocated, the odds of a successful launch are still relatively slim. Companies define marketing spend differently, so these percentages are not directly comparable.</p>
+<blockquote class="art-q">Different currencies. Same principle.</blockquote>
+
+    <div class="art-about"><img src="img/maria.jpg" alt="Maria DeRoy"><p><b>Hi, I’m Maria,</b> a brand strategist and consumer behaviour specialist with 10 years in premium and luxury branding. I write about how brands earn attention and trust.</p></div>
+    <div class="cta-row" style="justify-content:flex-start"><a class="btn" href="#subscribe">Subscribe</a><a class="btn ghost" href="https://mariaderoy.substack.com" target="_blank" rel="noopener">Read on Substack ↗</a></div>
+    <details class="art-src"><summary>Sources</summary><ul><li><a href="https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2025/05-28-2025-210536607" target=_blank rel=noopener>e.l.f. Beauty: Rhode acquisition</a></li><li><a href="https://www.beautyindependent.com/hailey-bieber-rhode-celebrity-financial-others-replicate/" target=_blank rel=noopener>Beauty Independent: Rhode marketing spend</a></li><li><a href="https://retaildive.com/news/advent-international-acquires-majority-stake-salt-and-stone/816194/" target=_blank rel=noopener>Retail Dive: Advent acquires majority stake in Salt & Stone</a></li><li><a href="https://www.pepsico.com/en/newsroom/press-releases/2025/pepsico-to-acquire-poppi" target=_blank rel=noopener>PepsiCo: acquisition of Poppi</a></li><li><a href="https://www.axios.com/2025/10/30/poppi-founder-allison-ellsworth-tiktok-brand" target=_blank rel=noopener>Axios: Poppi founder on TikTok</a></li><li><a href="https://quoteinvestigator.com/2022/04/11/advertising/" target=_blank rel=noopener>Quote Investigator: the Wanamaker quote</a></li></ul></details>
+    <nav class="art-nav"><a href="#case-05">← Case No. 05</a><a href="#case-03">Case No. 03 →</a></nav>
+  </div>
+</section>
+</main>
+
+<main id="page-case-03" class="page article" hidden>
+<section class="art-hero">
+  <div class="wrap art-wrap">
+    <a class="art-back" href="#thoughts">← All thoughts</a>
+    <div class="meta" style="margin-top:28px"><span>Case No. 03 · Fibre</span><span>November 2026</span></div>
+    <h1>Protein had its moment. Now it’s fibre.</h1>
+    <p class="art-sub">Why Oatly put fibre on the front of its new packs, and chose not to launch a high-protein milk.</p>
+    <p class="art-by">By Maria DeRoy · Mechanism: isolation effect, health halo</p>
+  </div>
+  <div class="wrap art-wrap"><figure class="art-cover"><img src="img/case03.jpg" alt="Case No. 03 cover"></figure></div>
+</section>
+<section class="art-body">
+  <div class="wrap art-wrap">
+<h2>The shift</h2>
+<p>Move over, protein. 2026 is the year of fibre. “Fibermaxxing” started on TikTok, driven by Gen Z and gut health. PepsiCo’s CEO Ramon Laguarta said “fiber will be the next protein,” and McDonald’s CEO said fibre is going to be big this year.</p>
+<p>Datassential found that 52% of people are interested in trying fibermaxxing. And most of us need it: only about 4% of UK adults reach 30g a day, and around 95% of Americans fall short.</p>
+<h2>The case</h2>
+<p>In September 2026, Oatly announced a Fibre Barista Edition and a Fibre Low-Cal Edition: 5g of fibre per 250ml, about one latte, against around 2g in its existing Barista. They are on shelves in the UK, the Netherlands, Sweden, Belgium, France, Germany and Austria, with the US to follow in January 2027.</p>
+<figure class="art-fig"><img src="img/fibre.jpg" alt="Case No. 03 carousel cover" loading="lazy"></figure>
+<h2>The twist</h2>
+<p>Oatly deliberately chose not to launch a high-protein milk. Its UK general manager, Bryan Carroll, explained why: most people already meet or exceed their protein needs through a balanced diet.</p>
+<h2>Three mechanisms</h2>
+<p>Claim fatigue. A signal only works when it’s rare (the isolation effect, von Restorff, 1933). When every pack says “protein”, from cereal to coffee, the word becomes wallpaper.</p>
+<p>The goal changed. Protein is about building. Fibre is about feeling full and in control, and in the GLP-1 era that matters.</p>
+<p>The health halo. One positive claim makes the whole product seem healthier (Chandon & Wansink, 2007). 42% of shoppers think “high fibre” on a label means healthier.</p>
+<h2>Borrowed vs owned</h2>
+<p>But the smartest part is the fit. Oats will never win a protein fight against dairy or soy. Fibre is a fight they already own: oats contain beta-glucans, a soluble fibre, and Oatly cites more than 30 years of oat research.</p>
+<p>Oatly didn’t chase a trend. It found the trend inside its own product. That’s my reading of the case: claims that fit who a brand already is are the ones people believe.</p>
+<p>A caveat: fibre is the next wellness nutrient, not the end of protein, and dietitians still say whole foods are the better source.</p>
+<h2>Ask yourself</h2>
+<p>Before you put the next trending word on your pack: am I borrowing this claim, or do I own it?</p>
+<blockquote class="art-q">Borrowed claims get noticed. Owned claims get believed.</blockquote>
+
+    <div class="art-about"><img src="img/maria.jpg" alt="Maria DeRoy"><p><b>Hi, I’m Maria,</b> a brand strategist and consumer behaviour specialist with 10 years in premium and luxury branding. I write about how brands earn attention and trust.</p></div>
+    <div class="cta-row" style="justify-content:flex-start"><a class="btn" href="#subscribe">Subscribe</a><a class="btn ghost" href="https://mariaderoy.substack.com" target="_blank" rel="noopener">Read on Substack ↗</a></div>
+    <details class="art-src"><summary>Sources</summary><ul><li><a href="https://www.dairyreporter.com/" target=_blank rel=noopener>FoodNavigator / DairyReporter: Why Oatly is going big on fibre (2026)</a></li><li><a href="https://edition.cnn.com/" target=_blank rel=noopener>CNN: Protein is so last year. Why fiber is the next big thing (2026)</a></li><li>von Restorff (1933), Psychologische Forschung 18</li><li>Chandon & Wansink (2007), Journal of Consumer Research 34(3)</li></ul></details>
+    <nav class="art-nav"><a href="#case-04">← Case No. 04</a><a href="#case-02">Case No. 02 →</a></nav>
+  </div>
+</section>
+</main>
+
+<main id="page-case-02" class="page article" hidden>
+<section class="art-hero">
+  <div class="wrap art-wrap">
+    <a class="art-back" href="#thoughts">← All thoughts</a>
+    <div class="meta" style="margin-top:28px"><span>Case No. 02 · Moncler × Uniqlo</span><span>November 2026</span></div>
+    <h1>Same jacket. Twelve times the price.</h1>
+    <p class="art-sub">Brand Battle, round one: Moncler vs Uniqlo. Two category leaders that never compete, and what that means for your brand.</p>
+    <p class="art-by">By Maria DeRoy · Mechanism: reference dependence</p>
+  </div>
+  <div class="wrap art-wrap"><figure class="art-cover"><img src="img/case02.jpg" alt="Case No. 02 cover"></figure></div>
+</section>
+<section class="art-body">
+  <div class="wrap art-wrap">
+<h2>Two leaders, one category</h2>
+<p>We’ve all heard of the category leader: the one brand that owns a category in people’s minds. But what if there are two? And they don’t even compete with each other.</p>
+<p>Think “puffer jacket.” For a lot of people, two names come up: Uniqlo and Moncler. Uniqlo’s Ultra Light Down Jacket is €79.90. A Moncler down jacket in Belgium runs from about €960 to €1,750. Same product, roughly twelve times the entry price. And yet nobody calls them competitors.</p>
+<h2>The mechanism: a reference point</h2>
+<p>Behavioural economics offers a useful lens. We don’t judge value in absolute terms; we judge it against a reference point (Kahneman & Tversky, 1979). Each price tier has its own.</p>
+<p>Uniqlo is the reference point for smart and functional: a good basic, at a price that needs no justification. Moncler is the reference point for status: a puffer that says something. It doesn’t sell warmth. It sells the Alps.</p>
+<figure class="art-fig"><img src="img/moncler.jpg" alt="Case No. 02 carousel cover" loading="lazy"></figure>
+<h2>The price is a signal</h2>
+<p>My reading: the price isn’t a markup. It’s a signal of which tier you’re in. Each brand is judged only against its own reference point, so both lead the same category without ever meeting on the shelf.</p>
+<h2>What this means for your brand</h2>
+<p>If you compare yourself with everyone in your market, you’re mixing tiers. While clients compare you with others, you’re playing someone else’s game.</p>
+<p>At the start of my career, I’d have said Moncler simply tells a better story. Now I see something different: each of them is the reference point in its own tier.</p>
+<h2>Pick your reference point</h2>
+<p>Your price, your message and your audience all follow from that choice. (Prices change by season, country and model; the comparison here uses entry prices.)</p>
+<blockquote class="art-q">Pick your reference point.</blockquote>
+
+    <div class="art-about"><img src="img/maria.jpg" alt="Maria DeRoy"><p><b>Hi, I’m Maria,</b> a brand strategist and consumer behaviour specialist with 10 years in premium and luxury branding. I write about how brands earn attention and trust.</p></div>
+    <div class="cta-row" style="justify-content:flex-start"><a class="btn" href="#subscribe">Subscribe</a><a class="btn ghost" href="https://mariaderoy.substack.com" target="_blank" rel="noopener">Read on Substack ↗</a></div>
+    <details class="art-src"><summary>Sources</summary><ul><li><a href="https://www.uniqlo.com/eu/" target=_blank rel=noopener>Uniqlo EU: Ultra Light Down Jacket</a></li><li><a href="https://www.breuninger.com/" target=_blank rel=noopener>Breuninger Belgium: Moncler down jackets</a></li><li>Kahneman & Tversky (1979), Prospect Theory, Econometrica 47(2)</li></ul></details>
+    <nav class="art-nav"><a href="#case-03">← Case No. 03</a><a href="#case-01">Case No. 01 →</a></nav>
+  </div>
+</section>
+</main>
+
+<main id="page-case-01" class="page article" hidden>
+<section class="art-hero">
+  <div class="wrap art-wrap">
+    <a class="art-back" href="#thoughts">← All thoughts</a>
+    <div class="meta" style="margin-top:28px"><span>Case No. 01 · Honey</span><span>November 2026</span></div>
+    <h1>Pretty gets noticed. Trusted gets bought.</h1>
+    <p class="art-sub">Why attention and trust are two different jobs, told through three jars of honey.</p>
+    <p class="art-by">By Maria DeRoy · Mechanism: costly signalling</p>
+  </div>
+  <div class="wrap art-wrap"><figure class="art-cover"><img src="img/case01.jpg" alt="Case No. 01 cover"></figure></div>
+</section>
+<section class="art-body">
+  <div class="wrap art-wrap">
+<h2>Three jars, three promises</h2>
+<p>In a Belgian supermarket, I found three jars of flower honey on one shelf.</p>
+<p>Ordinary: Carrefour Classic, €2.15 for 250g, a squeeze bottle, a blend from Romania, Argentina and Mexico. Cheap, but tried and tested.</p>
+<p>Designer: Beeliz, €5.09 for 250g, 100% French, “L’happyculture engagée”, one jar bought means 100 flowers sown. It wins the glance.</p>
+<p>Artisanal: a beekeeper from Ramillies, €8.99 for 500g, with the beekeeper’s own name and contact details on a plain label. The plainest jar, and my hypothesis is, the most trust. Its shelf was nearly empty. That’s an observation, not sales data: the jar also had a NEW tag.</p>
+<h2>Attention is not a purchase</h2>
+<p>Design does win the first try. 81% of Gen Z have tried a product because of standout packaging, and 63% have bought again for the same reason (Ad Age, 2024, via Sonoco × Caramel, 2025).</p>
+<p>But a first try isn’t commitment. And the shoppers who love the designer jar most have the least to spend right now.</p>
+<figure class="art-fig"><img src="img/honey.jpg" alt="Case No. 01 carousel cover" loading="lazy"></figure>
+<h2>What actually sells honey</h2>
+<p>When French honey buyers were asked why they buy, origin came first for 72%, taste for 51% and price for 46% (FLASHS for Alvadiem, April 2026, 2,000 people). Design isn’t in the top three.</p>
+<h2>Why the plain jar earns trust</h2>
+<p>A signal is credible when it’s costly to fake (Spence, 1973; Zahavi, 1975). A name and a phone number on a label is a promise the maker can be held to.</p>
+<p>My working hypothesis: we are moving from buying emotion to buying connection, belonging to a maker. When everyone sells emotion, accountability becomes the scarce thing, and imperfect design can read as honest.</p>
+<p>The skeptic’s view is fair too: staged naivety can also be a wolf in sheep’s clothing.</p>
+<h2>The middle is the most expensive place to be</h2>
+<p>The designer jar pays for attention and still competes on price: per kilo, it’s even more expensive than the beekeeper’s (€20.36 vs €17.98).</p>
+<p>Stuck in the middle? You’re liked, but not chosen.</p>
+<h2>Which side of the shelf are you?</h2>
+<p>If you’re not sure where in the market your product belongs, start with what your customer actually buys on: origin, proof, a person behind the product. Then decide how much of the shelf you need to win with design.</p>
+<blockquote class="art-q">Pretty gets noticed. Trusted gets bought.</blockquote>
+
+    <div class="art-about"><img src="img/maria.jpg" alt="Maria DeRoy"><p><b>Hi, I’m Maria,</b> a brand strategist and consumer behaviour specialist with 10 years in premium and luxury branding. I write about how brands earn attention and trust.</p></div>
+    <div class="cta-row" style="justify-content:flex-start"><a class="btn" href="#subscribe">Subscribe</a><a class="btn ghost" href="https://mariaderoy.substack.com" target="_blank" rel="noopener">Read on Substack ↗</a></div>
+    <details class="art-src"><summary>Sources</summary><ul><li><a href="https://www.sonoco.com/insights/6-packaging-trends-shaped-gen-z" target=_blank rel=noopener>Sonoco × Caramel: 6 packaging trends shaped by Gen Z (2025)</a></li><li><a href="https://presseagence.fr/paris-miel-une-enquete-revele-la-confiance-et-la-meconnaissance-des-consommateurs-francais/" target=_blank rel=noopener>FLASHS for Alvadiem: French honey buyers survey (April 2026)</a></li><li>Spence (1973), Job Market Signaling, QJE 87(3)</li><li>Zahavi (1975), Mate selection: a selection for a handicap, J. Theor. Biol. 53(1)</li></ul></details>
+    <nav class="art-nav"><a href="#case-02">← Case No. 02</a><span></span></nav>
   </div>
 </section>
 </main>
@@ -724,12 +1281,55 @@ body.menu-open .totop,body.menu-open .tg{opacity:0;pointer-events:none}
         <p class="lead-q">Maria was such a dream to work with!</p>
         <p>I appreciated the high-touch communication, quickness to help with anything and everything through the entire process, and the thoroughness of the process.</p>
         <p>Maria took a lot of time to understand me, my brand, and my goals, helped me develop the perfect logo and brand suite for StoryHeart, and did all the heavy lifting of launching a beautiful custom site. She went above and beyond to help me with content, too.</p>
-        <p class="lead-q">Couldn’t be happier with the outcome!</p>
+        <p class="lead-q">Couldn’t be happier with the outcome!”</p>
       </blockquote>
       <figcaption><span><b class="tname">Kimberly</b>StoryHeart Studio</span><a href="#works">See the project →</a></figcaption>
     </figure>
     <p class="pnote">Every project is scoped and priced individually after a first call.</p>
-    <div class="cta-row"><a class="btn" href="#contact">Start a project</a><a class="btn ghost" href="#works">Select works</a></div>
+    <div class="cta-row"><a class="btn" href="#contact">Start a project</a></div>
+  </div>
+</section>
+<section id="guide" class="inside">
+  <div class="wrap">
+    <p class="kicker">What a project delivers</p>
+    <hr class="rule">
+    <h2 class="reveal">Strategy and <em class="acc">guidelines</em></h2>
+    <p class="sub reveal">Excerpts from real projects. Tap a screen to pause it.</p>
+    <div class="deliv-grid">
+      <div class="deliv-col">
+        <p class="deliv-lab"><span>01</span> Brand strategy · 40 slides</p>
+        <div class="rec reveal" role="img" aria-label="Scrolling through excerpts of a brand strategy deck">
+      <div class="rec-bar"><span class="rec-dot"></span><span class="rec-dot"></span><span class="rec-dot"></span><span class="rec-file">AESTE_strategy.pdf</span><span class="rec-live">● REC</span></div>
+      <div class="rec-screen"><div class="rec-stack"><div class="rec-item"><img src="img/aeste-01.jpg" alt="Audit slide: Cover"></div><div class="rec-item"><img src="img/aeste-core.jpg" alt="Audit slide: Brand core"></div><div class="rec-item"><img src="img/aeste-map.jpg" alt="Audit slide: Positioning map"></div><div class="rec-item"><img src="img/aeste-prices.jpg" alt="Audit slide: Price audit"></div><div class="rec-item"><img src="img/aeste-archetype.jpg" alt="Audit slide: Archetype"></div><div class="rec-item"><img src="img/aeste-mood.jpg" alt="Audit slide: Moodboard"></div><div class="rec-item"><img src="img/aeste-tov.jpg" alt="Audit slide: Tone of voice"></div><div class="rec-item"><img src="img/aeste-visual.jpg" alt="Audit slide: Visual code"></div><div class="rec-item"><img src="img/aeste-01.jpg" alt="Audit slide: Cover"></div></div></div>
+    </div>
+        <ol class="rec-list"><li>01 · Cover</li><li>02 · Brand core</li><li>03 · Positioning map</li><li>04 · Price audit</li><li>05 · Archetype</li><li>06 · Moodboard</li><li>07 · Tone of voice</li><li>08 · Visual code</li></ol>
+      </div>
+      <div class="deliv-col">
+        <p class="deliv-lab"><span>02</span> Brand guidelines · 30 pages</p>
+        <div class="rec r169 reveal" role="img" aria-label="Scrolling through excerpts of a brand guidelines book">
+      <div class="rec-bar"><span class="rec-dot"></span><span class="rec-dot"></span><span class="rec-dot"></span><span class="rec-file">HOLIC_guidelines.pdf</span><span class="rec-live">● REC</span></div>
+      <div class="rec-screen"><div class="rec-stack"><div class="rec-item"><img src="img/holic-01.jpg" alt="Brand guidelines page: Cover" loading="lazy"></div><div class="rec-item"><img src="img/holic-marks.jpg" alt="Brand guidelines page: Brandmarks" loading="lazy"></div><div class="rec-item"><img src="img/holic-logo.jpg" alt="Brand guidelines page: Logo variations" loading="lazy"></div><div class="rec-item"><img src="img/holic-colour.jpg" alt="Brand guidelines page: Colour palette" loading="lazy"></div><div class="rec-item"><img src="img/holic-type.jpg" alt="Brand guidelines page: Typography" loading="lazy"></div><div class="rec-item"><img src="img/holic-pattern.jpg" alt="Brand guidelines page: Pattern" loading="lazy"></div><div class="rec-item"><img src="img/holic-print.jpg" alt="Brand guidelines page: Print" loading="lazy"></div><div class="rec-item"><img src="img/holic-digital.jpg" alt="Brand guidelines page: Digital" loading="lazy"></div><div class="rec-item"><img src="img/holic-01.jpg" alt="Brand guidelines page: Cover" loading="lazy"></div></div></div>
+    </div>
+        <ol class="rec-list"><li>01 · Cover</li><li>02 · Brandmarks</li><li>03 · Logo variations</li><li>04 · Colour palette</li><li>05 · Typography</li><li>06 · Pattern</li><li>07 · Print</li><li>08 · Digital</li></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="works-wwm" class="works">
+  <div class="wrap">
+    <p class="kicker">Portfolio</p>
+    <hr class="rule">
+    <h2 class="reveal">Select <em class="acc">works</em></h2>
+    <p class="sub reveal">Tap a project to open it.</p>
+    <div class="mosaic" id="mosaic"><button type="button" class="tile t-big has-img" data-i="0" style="--wb:#1a1714;--wf:#f3eee6;--wa:#e8b563"><img src="img/bader-photo.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span class="tm">No. 01</span><span class="tb"><span class="tn">Bader <em>of Vienna</em></span><span class="tt"><span>Luxury</span><span>B2C</span></span></span></button><button type="button" class="tile t-tall has-img" data-i="1" style="--wb:#5b2f23;--wf:#f6ece2;--wa:#f0c48a"><img src="img/kultura-cups.jpg" alt="" loading="lazy" style="object-position:50% 40%"><span class="tm">No. 02</span><span class="tb"><span class="tn"><em>Kultura</em></span><span class="tt"><span>HoReCa</span></span></span></button><button type="button" class="tile t-tall has-img" data-i="2" style="--wb:#e9dccb;--wf:#141210;--wa:#b5701f"><img src="img/storyheart-3.jpg" alt="" loading="lazy" style="object-position:60% 30%"><span class="tm">No. 03</span><span class="tb"><span class="tn">StoryHeart <em>Studio</em></span><span class="tt"><span>Service</span><span>Personal brand</span></span></span></button><button type="button" class="tile t-sm has-img" data-i="3" style="--wb:#2e3a30;--wf:#f1ece2;--wa:#d9c39a"><img src="img/bearden.jpg" alt="" loading="lazy" style="object-position:45% 55%"><span class="tm">No. 04</span><span class="tb"><span class="tn">Bear Den <em>Aspen</em></span><span class="tt"><span>HoReCa</span></span></span></button><button type="button" class="tile t-sm has-img" data-i="4" style="--wb:#2b2723;--wf:#f3eee6;--wa:#e8b563"><img src="img/bsc.jpg" alt="" loading="lazy" style="object-position:50% 45%"><span class="tm">No. 05</span><span class="tb"><span class="tn">BSC <em>Group</em></span><span class="tt"></span></span></button><button type="button" class="tile t-wide has-img no-name" data-i="5" aria-label="Holic" style="--wb:#1F4A35;--wf:#F3EEE8;--wa:#E8B9AE"><img src="img/holic-face.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span class="tm">No. 06</span><span class="tb"><span class="tn"><em>Holic</em></span><span class="tt"><span>Beauty</span></span></span></button></div>
+  </div>
+</section>
+
+<section class="recommend" style="padding-top:0">
+  <div class="wrap">
+    <hr class="rule">
+    <p class="rec-line">Not sure where to begin? I recommend starting with a <a href="#audit">Brand Audit</a>. It shows what to fix first, before you invest in a launch or a rebrand.</p>
   </div>
 </section>
 </main>
@@ -797,6 +1397,10 @@ body.menu-open .totop,body.menu-open .tg{opacity:0;pointer-events:none}
         <h2>Let’s start <em class="acc">the conversation</em></h2>
         <p>A question about the audit, a brand launch, a rebrand or a lecture? Write to me directly.</p>
         <a class="cmail" id="cmail" href="#" hidden></a>
+        <ul class="c-social">
+          <li><span>Instagram</span><a href="https://www.instagram.com/mariaderoy_/" target="_blank" rel="noopener">@mariaderoy_ ↗</a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/mariaderoy" target="_blank" rel="noopener">in/mariaderoy ↗</a></li>
+        </ul>
         <p class="or">or fill the form</p>
       </div>
       <form class="contact-form reveal" id="cForm" novalidate>
@@ -823,12 +1427,12 @@ body.menu-open .totop,body.menu-open .tg{opacity:0;pointer-events:none}
 
 <footer>
   <nav class="fnav">
-    <a href="#about">About</a><a href="#library">Library</a>
-    <a href="#works">Select works</a><a href="#faq">FAQs</a>
-    <a href="#work-with-me">Work with me</a><a href="#teaching">Teaching</a>
-    <a href="#contact">Contact</a><a href="#subscribe">Subscribe</a>
+    <a href="#about">About</a><a href="#expertise">Expertise</a>
+    <a href="#works">Select works</a><a href="#thoughts">Thoughts</a>
+    <a href="#work-with-me">Work with me</a><a href="#audit">Brand audit</a>
+    <a href="#teaching">Teaching</a><a href="#contact">Contact</a>
   </nav>
-  <a class="btn" href="#book">Book audit</a>
+  <a class="btn" href="#audit">Book your audit</a>
   <div class="social">
     <a href="https://www.instagram.com/mariaderoy_/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
     <a href="https://www.linkedin.com/in/mariaderoy" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 9h3v12H3zM9 9h2.9v1.7h.1c.4-.8 1.4-1.7 3-1.7 3.2 0 3.8 2.1 3.8 4.8V21h-3v-6.4c0-1.5 0-3.5-2.1-3.5s-2.5 1.7-2.5 3.4V21H9z"/></svg></a>
@@ -838,6 +1442,21 @@ body.menu-open .totop,body.menu-open .tg{opacity:0;pointer-events:none}
   <small>DeRoy Group · Brussels · Paris · © 2026</small>
 </footer>
 
+<div class="pm" id="pm" aria-hidden="true">
+    <div class="pm-bg" data-close></div>
+    <div class="pm-card" role="dialog" aria-modal="true" aria-labelledby="pmName">
+      <button type="button" class="pm-x" data-close aria-label="Close">×</button>
+      <div class="pm-gal" id="pmGal"></div>
+      <div class="pm-body">
+        <div class="meta"><span id="pmNo"></span><span>Select work</span></div>
+        <h3 id="pmName"></h3>
+        <div class="pm-tags" id="pmTags"></div>
+        <p id="pmDesc"></p>
+        <div class="pm-links" id="pmLinks"></div>
+        <div class="pm-nav"><button type="button" id="pmPrev">← Prev</button><a class="btn" href="#book" data-close>Book your audit</a><button type="button" id="pmNext">Next →</button></div>
+      </div>
+    </div>
+  </div>
 <button class="totop" id="totop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
 <button class="tg" id="tg" type="button" aria-label="Switch to night"></button>
 
@@ -858,7 +1477,7 @@ body.menu-open .totop,body.menu-open .tg{opacity:0;pointer-events:none}
 
   /* selected works modal */
   (function(){
-    var P=[{"name": "Bader <em>of Vienna</em>", "tags": ["Luxury", "B2C"], "bg": "#1a1714", "fg": "#f3eee6", "ac": "#e8b563", "gallery": ["img/bader-visual.jpg", "img/bader-logo.jpg"], "desc": "Launch strategy for a Viennese luxury perfume house. A competitive analysis of eight key competitors, a positioning matrix and a price spectrum showed exactly where the brand belongs.", "site": "", "insta": ""}, {"name": "<em>Kultura</em>", "tags": ["HoReCa"], "bg": "#5b2f23", "fg": "#f6ece2", "ac": "#f0c48a", "gallery": ["img/kultura-cups.jpg", "img/kultura-logo.jpg"], "desc": "Brand identity for a HoReCa concept, from the logo mark to the cups customers carry out of the door.", "site": "", "insta": ""}, {"name": "StoryHeart <em>Studio</em>", "tags": ["Service", "Personal brand"], "bg": "#e9dccb", "fg": "#141210", "ac": "#b5701f", "gallery": ["img/storyheart-3.jpg", "img/storyheart-2.jpg", "img/storyheart-1.jpg"], "desc": "Logo and full brand suite for StoryHeart, the launch of a custom website, and support with content along the way.", "site": "", "insta": ""}, {"name": "Bear Den <em>Aspen</em>", "tags": ["HoReCa"], "bg": "#2e3a30", "fg": "#f1ece2", "ac": "#d9c39a", "gallery": ["img/bearden.jpg"], "desc": "", "site": "", "insta": ""}, {"name": "BSC <em>Group</em>", "tags": [], "bg": "#2b2723", "fg": "#f3eee6", "ac": "#e8b563", "gallery": ["img/bsc.jpg"], "desc": "", "site": "", "insta": ""}, {"name": "Bioheal <em>Boh</em>", "tags": ["Beauty"], "bg": "#f2e4dc", "fg": "#141210", "ac": "#a8603e", "gallery": ["img/bioheal-jar.jpg", "img/bioheal-serum.jpg", "img/bioheal.jpg"], "desc": "", "site": "", "insta": ""}];
+    var P=[{"name": "Bader <em>of Vienna</em>", "tags": ["Luxury", "B2C"], "bg": "#1a1714", "fg": "#f3eee6", "ac": "#e8b563", "gallery": ["img/bader-visual.jpg", "img/bader-logo.jpg"], "desc": "Launch strategy for a Viennese luxury perfume house. A competitive analysis of eight key competitors, a positioning matrix and a price spectrum showed exactly where the brand belongs.", "site": "", "insta": ""}, {"name": "<em>Kultura</em>", "tags": ["HoReCa"], "bg": "#5b2f23", "fg": "#f6ece2", "ac": "#f0c48a", "gallery": ["img/kultura-cups.jpg", "img/kultura-logo.jpg"], "desc": "Brand identity for a HoReCa concept, from the logo mark to the cups customers carry out of the door.", "site": "", "insta": ""}, {"name": "StoryHeart <em>Studio</em>", "tags": ["Service", "Personal brand"], "bg": "#e9dccb", "fg": "#141210", "ac": "#b5701f", "gallery": ["img/storyheart-3.jpg", "img/storyheart-2.jpg", "img/storyheart-1.jpg"], "desc": "Logo and full brand suite for StoryHeart, the launch of a custom website, and support with content along the way.", "site": "", "insta": ""}, {"name": "Bear Den <em>Aspen</em>", "tags": ["HoReCa"], "bg": "#2e3a30", "fg": "#f1ece2", "ac": "#d9c39a", "gallery": ["img/bearden.jpg"], "desc": "", "site": "", "insta": ""}, {"name": "BSC <em>Group</em>", "tags": [], "bg": "#2b2723", "fg": "#f3eee6", "ac": "#e8b563", "gallery": ["img/bsc.jpg"], "desc": "", "site": "", "insta": ""}, {"name": "<em>Holic</em>", "tags": ["Beauty"], "bg": "#1F4A35", "fg": "#F3EEE8", "ac": "#E8B9AE", "gallery": ["img/holic-face.jpg", "img/holic.jpg", "img/holic-print.jpg", "img/holic-digital.jpg"], "desc": "Visual identity for a beauty bar in Saudi Arabia: logo system, colour palette, typography, pattern and brand applications.", "site": "", "insta": ""}];
     var pm=document.getElementById('pm'),gal=document.getElementById('pmGal'),cur=0,lastFocus=null;
     function fill(i){cur=(i+P.length)%P.length;var p=P[cur];
       pm.style.setProperty('--wb',p.bg);pm.style.setProperty('--wf',p.fg);pm.style.setProperty('--wa',p.ac);
@@ -879,7 +1498,7 @@ body.menu-open .totop,body.menu-open .tg{opacity:0;pointer-events:none}
   })();
 
   /* subscribe + contact. Fill these in to connect the forms. */
-  var CONTACT_EMAIL='';           // e.g. hello@mariaderoy.com
+  var CONTACT_EMAIL='mmafiarty@gmail.com';           // e.g. hello@mariaderoy.com
   var SUBSCRIBE_URL='https://mariaderoy.substack.com';
   /* payments. STRIPE_LINK: Stripe Payment Link (https://buy.stripe.com/...).
      In Stripe set "After payment" → redirect to https://mariaderoy.com/?paid=1
@@ -912,13 +1531,14 @@ body.menu-open .totop,body.menu-open .tg{opacity:0;pointer-events:none}
 
   /* pages (hash routing) */
   (function(){
-    var PAGES={'library':'page-library','work-with-me':'page-work-with-me','teaching':'page-teaching','contact':'page-contact','thanks':'page-thanks'};
+    var PAGES={'thoughts':'page-thoughts','work-with-me':'page-work-with-me','teaching':'page-teaching','contact':'page-contact','audit':'page-audit','thanks':'page-thanks'};['01','02','03','04','05','06'].forEach(function(n){PAGES['case-'+n]='page-case-'+n});
     var home=document.getElementById('top');
-    function route(){var h=decodeURIComponent(location.hash.slice(1)),pid=PAGES[h];
+    function route(){var h=decodeURIComponent(location.hash.slice(1)),pid=PAGES[h],target=null;
+      if(!pid&&h){var el0=document.getElementById(h);if(el0){var pg=el0.closest('.page');if(pg){pid=pg.id;target=el0}}}
       var was=home.hidden;
       document.querySelectorAll('.page').forEach(function(p){p.hidden=p.id!==pid});
       home.hidden=!!pid;
-      if(pid){window.scrollTo({top:0,behavior:'instant'});document.getElementById(pid).querySelectorAll('.reveal').forEach(function(e){e.classList.add('in')})}
+      if(pid){document.getElementById(pid).querySelectorAll('.reveal').forEach(function(e){e.classList.add('in')});if(target)requestAnimationFrame(function(){target.scrollIntoView({behavior:'instant'})});else window.scrollTo({top:0,behavior:'instant'})}
       else if(h){var el=document.getElementById(h);if(el)requestAnimationFrame(function(){el.scrollIntoView({behavior:was?'instant':'smooth'})})}}
     window.addEventListener('hashchange',route);route();
   })();
@@ -951,6 +1571,10 @@ body.menu-open .totop,body.menu-open .tg{opacity:0;pointer-events:none}
     addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(chk)}},{passive:true});chk();
     t.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};
   })();
+
+
+  /* inside an audit: pause on tap */
+  document.querySelectorAll('.rec').forEach(function(r){r.addEventListener('click',function(){r.classList.toggle('paused')})});
 
   /* meaning cloud */
   var W=[["Competitor research", 50, "a", "Who you’re really up against, what they promise and the gap you can own."], ["persona development", 44, "i", "Real customer portraits: who buys, why they buy and what makes them hesitate."], ["Pricing strategy", 42, "", "A price that signals your value, fits your positioning and protects your margin."], ["brand strategy", 58, "i a", "The core of it all: who you are, who you’re for and why people should choose you."], ["Campaign rollout", 36, "m", "How the strategy reaches people: channels, messages and the order to launch them in."], ["positioning matrix", 42, "i", "Your brand and competitors on the axes your customers care about, so you see where to stand."], ["Product launch", 40, "a", "Taking a new product to market with the right story, price and first audience."], ["social listening", 34, "i", "What people actually say about you, your competitors and your category online."], ["Trend setting", 40, "m", "Spotting the shifts early, so your brand is the one that sets the trend, not the one that follows it."]];
