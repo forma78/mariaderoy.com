@@ -265,6 +265,7 @@ footer small{color:#8a8075;letter-spacing:.14em;font-size:12px;text-transform:up
 .sub-form .btn{padding:12px 22px;font-size:12px}
 .form-note{min-height:24px;margin:14px 0 0;font-size:14px;color:var(--muted)}
 .form-note a{color:var(--accent)}
+.hp{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0!important}
 .contact-grid{display:grid;gap:40px;align-items:start}
 .contact-left h2{text-align:left;font-size:clamp(40px,7vw,60px)}
 .contact-left p{color:var(--muted);margin:18px 0 0}
@@ -832,6 +833,7 @@ section{padding:72px 0}
     <form class="sub-form reveal" id="subForm" novalidate>
       <label class="sr" for="subEmail">Email</label>
       <input type="email" id="subEmail" placeholder="Your email" autocomplete="email" required>
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn" type="submit">Subscribe</button>
     </form>
     <p class="form-note" id="subNote" role="status"></p>
@@ -1417,6 +1419,7 @@ section{padding:72px 0}
           <label><span>Name</span><input type="text" id="cName" placeholder="Full name" autocomplete="name" required></label>
         </div>
         <label><span>Message</span><textarea id="cMsg" rows="5" placeholder="Tell me about your brand and what you’d like to solve" required></textarea></label>
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button class="btn" type="submit">Send</button>
         <p class="form-note" id="cNote" role="status"></p>
       </form>
@@ -1497,8 +1500,12 @@ section{padding:72px 0}
     document.addEventListener('keydown',function(e){if(!pm.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')fill(cur+1);if(e.key==='ArrowLeft')fill(cur-1)});
   })();
 
-  /* subscribe + contact. Fill these in to connect the forms. */
-  var CONTACT_EMAIL='mmafiarty@gmail.com';           // e.g. hello@mariaderoy.com
+  /* subscribe + contact.
+     CONTACT_EMAIL: shown on the Contact page.
+     FORM_ENDPOINT: contact messages and new subscribers are emailed here (FormSubmit.co).
+     SUBSCRIBE_URL: Substack, offered only if sending fails. */
+  var CONTACT_EMAIL='mmafiarty@gmail.com';
+  var FORM_ENDPOINT='https://formsubmit.co/ajax/mmafiarty@gmail.com';
   var SUBSCRIBE_URL='https://mariaderoy.substack.com';
   /* payments. STRIPE_LINK: Stripe Payment Link (https://buy.stripe.com/...).
      In Stripe set "After payment" → redirect to https://mariaderoy.com/?paid=1
@@ -1514,19 +1521,31 @@ section{padding:72px 0}
     function ok(e){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)}
     var cm=document.getElementById('cmail');
     if(CONTACT_EMAIL){cm.hidden=false;cm.textContent=CONTACT_EMAIL;cm.href='mailto:'+CONTACT_EMAIL}
-    var sf=document.getElementById('subForm'),sn=document.getElementById('subNote');
-    sf.addEventListener('submit',function(e){e.preventDefault();var v=document.getElementById('subEmail').value.trim();
+    function send(data){
+      if(!FORM_ENDPOINT||!window.fetch)return Promise.reject(new Error('no endpoint'));
+      return fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+        .then(function(r){return r.json()}).then(function(j){if(String(j.success)!=='true')throw new Error(j.message||'not sent');return j})}
+    function hp(form){var h=form.querySelector('.hp');return h?h.value:''}
+    var sf=document.getElementById('subForm'),sn=document.getElementById('subNote'),sb=sf.querySelector('[type=submit]');
+    sf.addEventListener('submit',function(e){e.preventDefault();var si=document.getElementById('subEmail'),v=si.value.trim();
       if(!ok(v)){sn.textContent='Please enter a valid email.';return}
-      if(SUBSCRIBE_URL){sn.innerHTML='One more step: <a href="'+SUBSCRIBE_URL.replace(/\/$/,'')+'/subscribe?email='+encodeURIComponent(v)+'" target="_blank" rel="noopener">confirm your subscription →</a>'}
-      else{sn.textContent='Subscriptions open soon.'}});
-    var cf=document.getElementById('cForm'),cn=document.getElementById('cNote');
+      sn.textContent='Sending…';sb.disabled=true;
+      send({_subject:'New subscriber · mariaderoy.com',_template:'table',_honey:hp(sf),email:v})
+        .then(function(){sn.textContent='Thank you, you’re subscribed.';si.value=''})
+        .catch(function(){if(SUBSCRIBE_URL){sn.innerHTML='Something went wrong. You can <a href="'+SUBSCRIBE_URL.replace(/\/$/,'')+'/subscribe?email='+encodeURIComponent(v)+'" target="_blank" rel="noopener">subscribe on Substack →</a>'}else{sn.textContent='Something went wrong. Please try again later.'}})
+        .then(function(){sb.disabled=false})});
+    var cf=document.getElementById('cForm'),cn=document.getElementById('cNote'),cb=cf.querySelector('[type=submit]');
     cf.addEventListener('submit',function(e){e.preventDefault();
       var em=document.getElementById('cEmail'),nm=document.getElementById('cName'),ms=document.getElementById('cMsg'),bad=false;
       [[em,ok(em.value.trim())],[nm,nm.value.trim()],[ms,ms.value.trim()]].forEach(function(x){x[0].classList.toggle('bad',!x[1]);if(!x[1])bad=true});
       if(bad){cn.textContent='Please fill in all three fields.';return}
-      if(CONTACT_EMAIL){var href='mailto:'+CONTACT_EMAIL+'?subject='+encodeURIComponent(((document.querySelector('input[name=topic]:checked')||{}).value||'Enquiry')+' · '+nm.value.trim())+'&body='+encodeURIComponent(ms.value.trim()+'\n\n'+nm.value.trim()+' · '+em.value.trim());
-        cn.innerHTML='Your message is ready: <a href="'+href+'">open it in your email app →</a> or write to '+CONTACT_EMAIL+'.'}
-      else{cn.textContent='The form opens soon. Please check back shortly.'}});
+      var topic=(document.querySelector('input[name=topic]:checked')||{}).value||'Enquiry',N=nm.value.trim(),E=em.value.trim(),M=ms.value.trim();
+      cn.textContent='Sending…';cb.disabled=true;
+      send({_subject:'mariaderoy.com · '+topic+' · '+N,_template:'table',_honey:hp(cf),name:N,email:E,topic:topic,message:M})
+        .then(function(){cn.textContent='Thank you, your message has been sent. I’ll get back to you soon.';nm.value='';em.value='';ms.value=''})
+        .catch(function(){if(CONTACT_EMAIL){var href='mailto:'+CONTACT_EMAIL+'?subject='+encodeURIComponent(topic+' · '+N)+'&body='+encodeURIComponent(M+'\n\n'+N+' · '+E);
+          cn.innerHTML='The message didn’t go through. <a href="'+href+'">Send it from your email app →</a> or write to '+CONTACT_EMAIL+'.'}else{cn.textContent='Something went wrong. Please try again later.'}})
+        .then(function(){cb.disabled=false})});
   })();
 
   /* pages (hash routing) */
