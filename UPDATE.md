@@ -188,7 +188,7 @@ Maria's source texts are Google Docs on her Drive, named like "Case 06: … (Sub
 - [ ] **Case 02 sources** (Uniqlo, Breuninger) link to the shops' homepages. Replace them with product URLs if available.
 - [ ] **Project tiles:** add `site` / `insta` links in `var P=[`.
 - [ ] **Permissions to show client work:** AESTE strategy excerpts, HOLIC guidelines, Kimberly's (StoryHeart) testimonial.
-- [ ] **Web3Forms key:** create one at web3forms.com for mmafiarty@gmail.com and put it in `WEB3FORMS_KEY` (faster, more reliable form sending).
+- [x] **Web3Forms key** for mmafiarty@gmail.com is set in `WEB3FORMS_KEY` (1 Dec 2026).
 - [ ] **Email address:** consider one on the own domain, e.g. hello@mariaderoy.com, once the domain is connected.
 
 ---
