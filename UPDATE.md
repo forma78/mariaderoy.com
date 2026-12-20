@@ -14,13 +14,19 @@ The live site has parts that older copies don't have. If an update starts from a
    - the form sending code (`WEB3FORMS_KEY`, `FORM_ENDPOINT`, `function send(`) and the hidden `class="hp"` fields in both forms. Without them the forms only open the visitor's email app;
    - the button in `#book`: `id="payBtn"`, `id="payNote"`, and `STRIPE_LINK` / `BOOKING_URL` in the script;
    - the Thank you page `<main id="page-thanks">` and `'thanks'` in `var PAGES=` (Stripe sends buyers to `/?paid=1`, which opens it).
-3. **Price:** the site says **$990**. `STRIPE_LINK` is empty until there is a Stripe link for $990 (the old one charges $550), so "Book your audit" opens the Contact form. If the price changes, the Stripe link has to change too.
+3. **Price and booking:** the site says **$990**. Every "Book your audit" button (home, menu, audit page, essays, project cards) goes straight to the Contact form, with the topic "Business audit" selected (`href="#contact" data-topic="Business audit"`, or `../../#contact` on essay pages). `STRIPE_LINK` is empty: the old Stripe link charges $550. If a $990 link is added, only the button in `#book` (`id="payBtn"`) switches to it.
 4. **Hosting is Vercel, not Netlify.** Theo publishes the site (GitHub → Vercel). The Netlify notes below don't apply; on Vercel `robots.txt`, `sitemap.xml`, `llms.txt` and `/thoughts/<slug>/` work as plain files with no extra config.
 5. **Hand over** the whole folder and say in one line what changed (or add an entry to section 1 below).
 
 ---
 
 ## 1. What changed in this version
+
+### 20 December 2026 (2): booking buttons, favicon
+
+- **Every "Book your audit" button now opens the Contact form directly**, with "Business audit" selected. Before, they went to the audit page, then to the price box, then to the form. This covers home, the menu, the audit page, the Work with me page, the Thoughts page, the project cards and all 8 essays.
+- **Favicon:** the MD monogram was already live, but browsers kept showing the old gold "M" from their cache. The icon links now end in `?v=20261220`, so browsers fetch the new icon. If the icon changes again, change that number in every icon link (`index.html`, `thoughts/*/index.html`, `404.html`).
+- New `favicon.ico` (16, 32, 48 px) in the site root, for Google and browsers that ask for it by default. `404.html` now has the same icon links as the other pages.
 
 ### 20 December 2026: merged into the live site
 
