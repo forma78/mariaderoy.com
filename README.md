@@ -1,6 +1,6 @@
 # mariaderoy.com
 
-Статический сайт Maria DeRoy: один `index.html` и картинки в `img/`. Сборка не нужна.
+Статический сайт Maria DeRoy: `index.html`, отдельные страницы эссе в `thoughts/` и картинки в `img/`. Сборка не нужна.
 
 ## Главное правило
 
@@ -26,27 +26,29 @@ git push
 
 | Файл | Что это |
 |---|---|
-| `index.html` | Весь сайт: стили, разметка, скрипт, SEO-теги |
-| `img/` | Фото, слайды и обложки проектов; `og.jpg` — превью для соцсетей (1200×630) |
-| `favicon.svg` | Иконка во вкладке браузера |
+| `index.html` | Весь сайт, кроме эссе: стили, разметка, скрипт, SEO-теги |
+| `thoughts/<slug>/index.html` | 8 эссе, каждое на своей странице |
+| `img/` | Фото, слайды и обложки проектов; `og.jpg` — превью для соцсетей (2400×1260) |
+| `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` | Иконка MD во вкладке браузера и на экране телефона |
 | `404.html` | Страница «не найдено» |
 | `robots.txt`, `sitemap.xml` | Для поисковиков |
+| `llms.txt` | Краткое описание Марии, услуг и эссе для AI-ассистентов |
 | `UPDATE.md` | Заметки для Марии и её Claude: как устроен сайт и что нельзя удалять |
 | `.vercelignore` | Не даёт опубликовать README и UPDATE.md на сайте |
 | `CNAME`, `.nojekyll` | Остались от GitHub Pages. Vercel их не использует, но и не мешают |
 
 ## Страницы
 
-Все страницы живут внутри `index.html` и открываются через `#hash`:
+Страницы, кроме эссе, живут внутри `index.html` и открываются через `#hash`:
 
 | Адрес | Страница |
 |---|---|
-| `/` | Главная: Hello, 01 About, 02 Expertise, 03 How I think, 04 Experience, 05 Select works, 06 Thoughts, 07 Kind words, 08 Work together, Subscribe |
-| `/#audit` | Brand Audit: оффер, пример (слайды AESTE), FAQ, кнопка оплаты |
-| `/#work-with-me` | Brand launch & rebranding |
-| `/#thoughts` | Все эссе |
-| `/#case-01` … `/#case-06` | Отдельные эссе |
-| `/#teaching` | Лекции и корпоративное обучение |
+| `/` | Главная: Hello, 01 Start here, 02 About me, 03 Select works, 04 Thoughts (карусель), Kind words, 06 Next step, Subscribe |
+| `/#audit` | Business audit: оффер, слайды стратегии, FAQ, кнопка «Book your audit» |
+| `/#work-with-me` | Два предложения (Launch / Scale), How I work, Select works, отзыв |
+| `/#thoughts` | Все эссе карточками |
+| `/thoughts/<slug>/` | Отдельные эссе (8 страниц). Старые ссылки `/#case-01` … `/#case-08` сами переходят на них |
+| `/#speaking` | Выступления и воркшопы (старый адрес `/#teaching` тоже работает) |
 | `/#contact` | Почта, Instagram, LinkedIn, форма |
 | `/#thanks` | «Thank you» после оплаты (открывается сама по `/?paid=1`) |
 
@@ -60,12 +62,12 @@ git push
 | Ключ Web3Forms (формы) | `WEB3FORMS_KEY=` |
 | Запасной адрес FormSubmit | `FORM_ENDPOINT=` |
 | Substack (запасной вариант, если подписка не отправилась) | `SUBSCRIBE_URL=` |
-| Ссылка на оплату Stripe | `STRIPE_LINK=` и `id="payBtn"` (в обоих местах) |
+| Ссылка на оплату Stripe | `STRIPE_LINK=` (кнопка `id="payBtn"` берёт ссылку оттуда) |
 | Ссылка Calendly после оплаты | `BOOKING_URL=` |
-| Цена аудита (два места) | `$550` |
+| Цена аудита | `$990`: описание в `<head>`, JSON-LD (там же `"price": "990"`), три кнопки и большая цена в `#book` рядом с зачёркнутой `$1,590` |
 | Instagram / LinkedIn | `instagram.com/mariaderoy_` и `linkedin.com/in/mariaderoy` |
 | Плитки проектов (Select works) | `var P=[` (название, теги, описание, картинки, сайт, Instagram) |
-| Эссе | `id="page-case-01"` … `id="page-case-06"` |
+| Эссе | `thoughts/<slug>/index.html`; карточки — в `#cases .gallery` и `#page-thoughts .lib-grid` в `index.html` |
 | Акцентный цвет | `--red:` |
 | Заголовок и описание для Google и соцсетей | `<title>`, `og:` |
 
@@ -73,7 +75,8 @@ git push
 
 ## Оплата (Stripe)
 
-- Brand Audit продаётся через Stripe Payment Link. Кнопка «Book your audit» в блоке с ценой (`#book`) ведёт на неё.
+- Business audit продаётся через Stripe Payment Link. Кнопка «Book your audit» в блоке с ценой (`#book`) ведёт на неё, если `STRIPE_LINK` заполнен. Если пустой, кнопка открывает форму Contact с темой «Business audit».
+- **С 20.12.2026 `STRIPE_LINK` пустой.** Старая ссылка `buy.stripe.com/14A5kD29ZdBIagcbb1dUY01` берёт $550, а на сайте теперь $990. Когда будет ссылка на $990, вставить её в `STRIPE_LINK`.
 - Цена на сайте и цена в Stripe-ссылке не связаны: при смене цены менять и текст на сайте, и ссылку в Stripe.
 - В настройках ссылки, в разделе «After payment», должна стоять переадресация на `https://mariaderoy.com/?paid=1`. С этого адреса открывается страница «Thank you» с кнопкой Calendly.
 
@@ -101,7 +104,19 @@ git push
 
 В `UPDATE.md` для её Claude записано, что начинать надо с актуальных файлов сайта и что из них нельзя удалять.
 
-## Что добавлено поверх версии Марии (01.12.2026)
+## Что добавлено поверх версии Марии
+
+### 20.12.2026
+
+Архив Марии от 19.12 (`mariaderoy-site.zip`) снова был сделан на копии без наших доработок. Взяли её версию целиком (новый дизайн, 8 эссе в `thoughts/`, SEO и GEO, favicon MD) и вернули в `index.html`:
+
+- отправку форм на почту (`WEB3FORMS_KEY`, `FORM_ENDPOINT`, `function send(`) и скрытые поля `class="hp"` в обеих формах;
+- кнопку оплаты в `#book` (`id="payBtn"`, `id="payNote"`, `STRIPE_LINK`), сейчас без ссылки (см. «Оплата»);
+- страницу «Thank you» (`page-thanks`, `'thanks'` в `var PAGES=`) с кнопкой Calendly и переход на неё по `?paid=1`. «Brand Audit» на ней заменили на «Business audit».
+
+Удалены картинки, которые больше нигде не используются: `img/aeste-*.jpg` (заменены на `img/strategy-*.jpg` без названия клиента) и слайды гайдлайнов HOLIC (`holic-01`, `-colour`, `-logo`, `-marks`, `-pattern`, `-type`).
+
+### 01.12.2026
 
 Версия Марии сделана на старой копии сайта. При переносе вернули:
 
@@ -116,7 +131,8 @@ git push
 
 - [x] Эссе 01–06: тексты с Substack и их картинки (`img/sub/`), обновление Марии от 01.12.2026.
 - [x] Цена аудита: Мария предлагала $590, оставили $550, как в Stripe-ссылке (01.12.2026).
-- [ ] Получить разрешение показывать: слайды стратегии AESTE, гайдлайны HOLIC, отзыв Kimberly (StoryHeart).
+- [ ] Цена аудита теперь $990 (версия Марии от 19.12.2026). Нужна новая Stripe-ссылка на $990 в `STRIPE_LINK` (20.12.2026).
+- [ ] Получить разрешение показывать: слайды стратегии AESTE (с 15.12 без названия клиента), отзыв Kimberly (StoryHeart).
 - [ ] Ссылки на сайт и Instagram у проектов в `var P=[` (пусто у всех шести; у Bear Den и BSC нет и описания).
 - [ ] По желанию: почта на своём домене (например hello@mariaderoy.com).
 
